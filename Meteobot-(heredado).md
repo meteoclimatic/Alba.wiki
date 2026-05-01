@@ -1,6 +1,6 @@
 MeteoBOT es el nombre que recibe el robot que realiza las lecturas de datos de las estaciones meteorológicas que los usuarios ponen a disposición de Meteoclimatic.
 
-* Los datos son registrados por Meteobot leyendo el fichero de datos [La Plantilla](https://github.com/meteoclimatic/Alba/wiki/La-Plantilla-Meteoclimatic-%28heredado%29) que el usuario deja disponible en un servidor FTP o WEB. 
+* Los datos son registrados por Meteobot leyendo el fichero de datos ([La Plantilla](https://github.com/meteoclimatic/Alba/wiki/La-Plantilla-Meteoclimatic-%28heredado%29)) que el usuario genera con un [Software de Gestión de Estaciones Meteorológicas](https://github.com/meteoclimatic/Alba/wiki/Software-de-Gesti%C3%B3n-de-Estaciones-Meteorol%C3%B3gicas) y lo deja disponible en un servidor FTP o WEB, donde es leído por Meteobot. 
 * Para activar Meteobot, debes registrar en la configuración de la estación, la URL, link o enlace al fichero de datos:
 
 <img alt="urldelaplantilla" src="https://github.com/user-attachments/assets/78fc365d-e65d-44a8-824f-af735d183141" />
@@ -10,10 +10,12 @@ MeteoBOT es el nombre que recibe el robot que realiza las lecturas de datos de l
 ## Identificación de MeteoBOT
 MeteoBOT se podrá encontrar en los logs de acceso a los servidores con la siguiente cadena de agente de usuario:
 
+```
  Mozilla/5.0 (compatible; MeteoBOT/Alba.1.2101; +http://www.meteoclimatic.net/meteobot.html)
+```
 
 ## Periodicidad de la lectura de datos
-En Alba, Meteobot accede a los datos de cada estación cada 5 minutos
+**En Alba, Meteobot accede a los datos de cada estación cada 5 minutos**, a diferencia de lo que ocurría en Rainbow que era cada 15 minutos.
 
 ## Bloqueo de MeteoBOT
 En ocasiones, proveedores con exceso de celo o miedo, bloquean la IP de MeteoBOT, que puede ser también la de Meteoclimatic. En estos casos, Meteoclimatic nada puede hacer para leer estos datos de las estaciones de los usuarios. Si un usuario publica sus datos y estos no aparecen en la web, ni muestra avisos de error en su panel de control, puede ponerse en contacto con Meteoclimatic para encontrar alguna solución al respecto.
