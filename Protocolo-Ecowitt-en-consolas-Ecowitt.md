@@ -1,4 +1,4 @@
-En este artículo vamos a describir como configurar nuestras consolas y pasarelas Ecowitt para enviar datos a Meteoclimatic:
+En este artículo vamos a describir como configurar nuestras consolas y pasarelas Ecowitt (y sus clónicas) para enviar datos a Meteoclimatic:
 
 * De manera directa
 * Sin intermediarios
@@ -18,6 +18,7 @@ Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar
 * Es absolutamente recomendable que la zona horaria de nuestra consola/pasarela esté en UTC.
 * En Meteoclimatic es necesario la configuración de la estación esté en UTC dado que estas estaciones **envían siempre la hora en dicha zona horaria**
 
+<img alt="zona horaria utc" src="https://github.com/user-attachments/assets/3fd4e8c4-b3aa-4544-bf67-bf902f820ebe" />
 
 ## Configuración Protocolo Ecowitt en las consolas y pasarelas Ecowitt
 
