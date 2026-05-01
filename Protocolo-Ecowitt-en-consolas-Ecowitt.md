@@ -26,6 +26,11 @@ Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar
 
 <img alt="zona horaria utc" src="https://github.com/user-attachments/assets/3fd4e8c4-b3aa-4544-bf67-bf902f820ebe" />
 
+### Software
+* Aunque no es imprescindible, conviene marcar "Sin Software" en la sección "Estación" de la configuración en Meteoclimatic
+
+<img alt="software" src="https://github.com/user-attachments/assets/2046f819-5f03-4856-9086-1dcc7de1c007" />
+
 ## Configuración Protocolo Ecowitt en las consolas y pasarelas Ecowitt
 
  
