@@ -10,13 +10,17 @@ En este artículo vamos a describir como configurar nuestras consolas y pasarela
 Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar atención a una serie de puntos para evitar problemas posteriores.
 
 ### Calibración de la presión absoluta
-
 * **El valor del Offset de la presión absoluta en la consola debe ser cero**
 
-### Zona horaria de nuestra consola/pasarela
+### Altitud declarada en Meteoclimatic
+* Comprueba que la altitud declarada en Meteoclimatic es correcta. Es muy importante dado que Meteoclimatic no utiliza la presión relativa que envían estos dispositivos. **Utiliza la presión absoluta, compensado con la temperatura media de las últimas 12 horas y la altitud del sensor barométrico.**
 
-* Es absolutamente recomendable que la zona horaria de nuestra consola/pasarela esté en UTC.
-* En Meteoclimatic es necesario la configuración de la estación esté en UTC dado que estas estaciones **envían siempre la hora en dicha zona horaria**
+### Zona horaria de nuestra consola/pasarela
+* Es absolutamente recomendable que la zona horaria de nuestra consola/pasarela esté en UTC. Cada consola o pasarela puede tener una forma diferente de establecer la zona horaria UTC
+  * En las consolas tipo WS2910 hay que establecerlo en https://ecowitt.net en la opción Devices del menú principal
+  * En las consolas tipo HP2550 se hace en la propia consola
+  * En las consolas más modernas y en todas las pasarelas, se puede hacer desde la APP WSView+ o la APP Ecowitt. También lo puedes hacer desde el interface Web de la que disponen algunas consolas y pasarelas.
+* En Meteoclimatic es necesario que la configuración de la estación esté en UTC dado que estas estaciones **envían siempre la hora en dicha zona horaria**
 
 <img alt="zona horaria utc" src="https://github.com/user-attachments/assets/3fd4e8c4-b3aa-4544-bf67-bf902f820ebe" />
 
