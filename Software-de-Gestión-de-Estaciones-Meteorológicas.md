@@ -1,0 +1,1 @@
+En esta página encontrarás información general sobre los diferentes programas de adquisición de datos meteorológicos que puedes usar para compartirlos en la Red Meteoclimatic.
