@@ -17,8 +17,9 @@ Una vez hemos dado de alta nuestra estación en Meteoclimatic podremos descargar
 
 Un modelo de plantilla es el siguiente, :
 
-\*VER=DATA2
-\*COD=<código de estación>
+```
+*VER=DATA2
+*COD=<código de estación>
 *SIG=<token>
 *UPD=<fecha DD-MM-YYYY HH:MM)
 *TMP=<temperatura Celsius>
@@ -60,7 +61,7 @@ Un modelo de plantilla es el siguiente, :
 *YHUV=<Valor máximo de índice de rayos UVA del año natural en curso>
 *YPCP=<Valor de precipitación total acumulada en el año natural en curso>
 *EOT*
-
+```
 
 Un ejemplo casi real:
 
