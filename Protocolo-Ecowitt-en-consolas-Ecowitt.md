@@ -11,7 +11,7 @@ Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar
 
 ### Calibración de la presión absoluta
 
-* **El valor del Offset de la presión absoluta en la consola debe ser cero. **
+* **El valor del Offset de la presión absoluta en la consola debe ser cero**
 
 ### Zona horaria de nuestra consola/pasarela
 
@@ -19,7 +19,7 @@ Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar
 * En Meteoclimatic es necesario la configuración de la estación esté en UTC dado que estas estaciones **envían siempre la hora en dicha zona horaria**
 
 
-==Configuración Protocolo Ecowitt - API Meteoclimatic==
+## Configuración Protocolo Ecowitt en las consolas y pasarelas Ecowitt
 
  
 
