@@ -45,22 +45,17 @@ Seleccionamos el Protocolo Ecowitt en el desplagable y tendremos todos los datos
 
 Ahora solo queda introducir estos datos en la consola o pasarela, mediante la APP WSView+, la APP Ecowitt o el interface WEB que muchas consolas y pasarelas disponen para facilitar este trabajo.
 
-
-
-
- ATENCIÓN: Si usas el portapapeles de Windows para copiar el API-KEY, puede
- que te inserte un espacio en blanco al final de la API-KEY, verifica
- que los datos son correctos.
-
 A continuación se indica como se introducen estos datos en la consola o pasarela mediante las aplicaciones WSView+ y Ecowitt.
 
-No obstante, os advertimos que es a título informativo, ya que estas aplicaciones para móvil pueden cambiar mucho de una versión a otra.
+### No obstante, advertimos que es a título informativo, ya que estas aplicaciones para móvil pueden cambiar mucho de una versión a otra.
 
-### APP WSView+
+## Interface WEB
 
-En la lista de dispositivo que nos aparece en el inicio de la APP, seleccionamos el que vamos a configurar.
 
-Nos aparece la pantalla principal del dispositivo, hacemos click en "More" arriba a la derecha, seleccionamos "Weather Services".
+
+## APP WSView+
+
+En la pantalla principal del dispositivo, hacemos click en "More" arriba a la derecha, seleccionamos "Weather Services".
 
 A continuación en la parte superior de la pantalla nos aparecen los servicios a los que podemos subir datos, vamos desplazándonos a la derecha hasta que vemos "Customized". Hacemos click en "Enable", hacemos click en "Ecowitt" y a continuación introducimos los datos.
 
@@ -68,7 +63,7 @@ Recuerda hacer click en "SAVE" arriba a la derecha. De lo contrario todo el proc
 <br /><br>
 
 
-### APP ECOWITT
+## APP ECOWITT
 
 En la APP Ecowitt es parecido pero algo diferente.
 
@@ -76,5 +71,4 @@ En la pantalla principal del dispositivo, hacemos click en los 3 puntos que sale
 
 Recuerda hacer click en "SAVE"
 
-<span style="background-color:red">'''IMPORTANTE: EN LA APP ECOWITT (a diferencia de WSView+), la propia aplicación ya añade el / al principio del campo PATH'''. Por tanto, en la APP Ecowitt no debes escribir "/v2/ew......." sino "v2/ew....". '''Si no prestas atención a esto, la API no funcionará pues llegará con //vw/ew al principio''', lo cual no es problema, pero la APP Ecowitt "se come" el último dígito de la Api Key por lo que no funciona la API</span>
-
+### IMPORTANTE: EN LA APP ECOWITT, la propia aplicación ya añade el / al principio del campo PATH. Por tanto, en la APP Ecowitt no debes escribir "/v3/ew......." sino "v3/ew....". 
