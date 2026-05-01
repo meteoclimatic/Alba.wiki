@@ -15,6 +15,8 @@ Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar
 ### Altitud declarada en Meteoclimatic
 * Comprueba que la altitud declarada en Meteoclimatic es correcta. Es muy importante dado que Meteoclimatic no utiliza la presión relativa que envían estos dispositivos. **Utiliza la presión absoluta, compensado con la temperatura media de las últimas 12 horas y la altitud del sensor barométrico.**
 
+<img alt="Altitud" src="https://github.com/user-attachments/assets/26299afa-2f62-4151-a6cd-7efc60cf01fe" />
+
 ### Zona horaria de nuestra consola/pasarela
 * Es absolutamente recomendable que la zona horaria de nuestra consola/pasarela esté en UTC. Cada consola o pasarela puede tener una forma diferente de establecer la zona horaria UTC
   * En las consolas tipo WS2910 hay que establecerlo en https://ecowitt.net en la opción Devices del menú principal
@@ -32,40 +34,6 @@ Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar
 
  
 
-Con esta API, Meteoclimatic puede recibir datos de cualquier estación que utilice el protocolo Ecowitt.
-
- 
-
-Este protocolo es usado por estaciones de diversas marcas fabricadas por el gigante chino Fine Offset. Marcas como Ecowitt, Froggit, Sainlogic, Watson, Waldbeck, etc, etc, son algunas de de las que podrás utilizar con este protocolo.
-
-===Registrar una estación=== 
-
-*Para utilizar este protocolo, primero tienes que haber [[como dar de alta una estación|'''registrado una estación en Meteoclimatic.''']]
-
-===Datos que son necesarios para enviar datos con la API Ecowitt-Meteoclimatic===
-
-*Una vez dada de alta, entra en la ficha de la estación (haciendo click en el nombre de la estación dentro el menú lateral Mis Estaciones.
-*Verás dos campos que utilizaremos posteriormente:
-**'''[[API-KEY]]'''
-**'''[[Código de estación]]'''
-
-Copia estos dos datos, los usaremos posteriormente.
-
-[[Archivo: Ecowitt-1.jpg|800px]]
-
-Ya que estamos en la [[Ficha de la estacion|'''ficha de la estación''']], aprovechamos para verificar que la '''[[altitud|altitud sobre el nivel del mar]]''' es correcta. Esto será importante posteriormente, ya que Meteoclimatic utilizará este dato para calcular la '''[[presión atmosférica relativa]]''' o reducida a nivel del mar.
-
-*Verifica que en el campo de software utilizado tengamos marcado: '''[[Meteo CT]]'''
-
-*Verifica que en '''[[factor de calibración del barómetro]]''', tengamos indicado "cero"
-
-*Verifica que tengas establecido '''[[UTC]]''' en la zona horaria. Si marcas otra zona horaria, tu estación no se actualizará en Meteoclimatic.
-
-'''ATENCIÓN: Además de marcar la zona horaria UTC en la configuración de Meteoclimatic, es importante marcar la misma zona horaria UTC en tu consola/gateway, tal como hemos indicado anteriormente. De lo contrario, los datos de precipitación se verán alterados con el cambio de día. 
- 
-[[Archivo:Ecowitt-2.jpg|800px]]
-
-Pulsamos en el botón "GUARDAR" para salvar los cambios realizados.
 
 ===Configuración de la API===
 
