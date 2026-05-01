@@ -33,12 +33,15 @@ Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar
 
 ## Configuración Protocolo Ecowitt en las consolas y pasarelas Ecowitt
 
- 
+Para configurar la consola con los datos necesarios para enviar datos a Meteoclimatic, iremos la configuración de la estación en Meteoclimatic y seleccionaremos la pestaña "API"
 
+<img alt="api-1" src="https://github.com/user-attachments/assets/5ce6de05-a83f-45ca-88de-796338d384f7" />
 
+Al seleccionar API, automáticamente nos saldrá la configuración de las API para los protocolos Ecowitt, Wunderground y API WeatherLink Live
 
- 
+Seleccionamos el Protocolo Ecowitt en el desplagable y tendremos todos los datos que debemos introducir en la consola o la pasarela:
 
+<img width="1210" height="883" alt="api-2" src="https://github.com/user-attachments/assets/f2a89c6f-4b17-414a-b524-11d25c54021c" />
 
 ===Configuración de la API===
 
