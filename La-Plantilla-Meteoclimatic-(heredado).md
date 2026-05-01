@@ -4,8 +4,8 @@ Las plantillas son generadas por los diferentes software utilizados por los obse
 
 Actualmente las plantillas son usadas por estaciones que envían datos mediante estos sistemas:
 
-* Meteobot
-* Envío con API Meteoclimatic V3
+* [Meteobot](https://github.com/meteoclimatic/Alba/wiki/Meteobot-%28heredado%29)
+* [Envío con API Meteoclimatic V3](https://github.com/meteoclimatic/Alba/wiki/Env%C3%ADo-con-API-Meteoclimatic-V3)
 
 Las estaciones meteorológicas que envían datos directamente desde su consola (protocolo Ecowitt, protocolo Wunderground, etc) o mediante APIs de terceros (WeatherLink Live, Cloud Ecowitt.net, etc) no utilizan estas plantillas ya que tienen su propio formato de datos que es interpretado directamente por Meteoclimatic
 
