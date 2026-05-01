@@ -50,8 +50,17 @@ A continuación se indica como se introducen estos datos en la consola o pasarel
 ### No obstante, advertimos que es a título informativo, ya que estas aplicaciones para móvil pueden cambiar mucho de una versión a otra.
 
 ## Interface WEB
+Una vez entramos en la página de configuración del interface Web de la consola o pasarela, seleccionamos Weather Services
 
+<img width="500" alt="webui-1" src="https://github.com/user-attachments/assets/2b2696e9-510d-4b7e-86a9-f0a2c5f6dffc" />
+<img width="500" alt="webui-2" src="https://github.com/user-attachments/assets/f8fd9e27-631d-4539-b825-884bc51fbd7d" />
 
+* Bajamos hasta la sección Customized
+* Seleccionamos "Customized Enable"
+* Seleccionamos "Protocol Type Same As Ecowitt"
+* Introduciremos los datos de Hostname, Path, Port y Upload Interval
+
+Recuerda grabar los cambios usando el botón "SAVE"
 
 ## APP WSView+
 
