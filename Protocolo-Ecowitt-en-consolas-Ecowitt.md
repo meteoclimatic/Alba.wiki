@@ -11,26 +11,13 @@ Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar
 
 ### Calibración de la presión absoluta
 
-El valor del Offset de la presión absoluta en la consola debe ser cero. 
+* **El valor del Offset de la presión absoluta en la consola debe ser cero. **
 
+### Zona horaria de nuestra consola/pasarela
 
-Esto es un error, salvo que dispongas del instrumental necesario para calibrar el '''[[sensor barométrico]]''' (99% de los usuarios no lo tienen)
+* Es absolutamente recomendable que la zona horaria de nuestra consola/pasarela esté en UTC.
+* En Meteoclimatic es necesario la configuración de la estación esté en UTC dado que estas estaciones **envían siempre la hora en dicha zona horaria**
 
-<span style="background-color:yellow">'''Por tanto, el campo [[ABS OFFSET]] debe estar a cero, puesto que es de calibración y no sirve para ajustar la [[presión atmosférica relativa]].'''</span>
-
-En el caso del protocolo Ecowitt, Meteoclimatic utiliza tanto la '''[[Presión_atmosférica_relativa|presión atmosférica absoluta]]''', como la '''[[altitud|altitud sobre el nivel del mar]]''' del '''[[sensor barométrico]]''' (generalmente la consola). Por eso es tan importante que el campo '''[[ABS OFFSET]]''' esté correctamente calibrado (o mejor a cero si no tienes modo de hacerlo) y que la altitud informada de la consola sea correcta.
-
-===Zona horaria de nuestra consola/pasarela===
-Aunque no es estrictamente necesario, es absolutamente recomendable que la [[zona horaria]] de nuestra consola/pasarela esté en [[UTC]].
-
-Estos dispositivos, cuando envían datos con el protocolo Ecowitt SIEMPRE envían los datos con la hora en [[UTC]], independientemente que la tengamos configurada en la hora local o no.
-
-'''Por ello, para evitar problemas con los datos acumulados de precipitación diaria, debemos establecer la zona horaria en [[UTC]].'''
-
-Si no lo haces, no pasa nada catastrófico. Lo único que puede pasar es que los totales de lluvia no sean correctos y tengas que editarlos posteriormente a mano.  
-
-Para establecer la [[zona horaria]] puedes mirar este artículo: [[ecowitt-zona-horaria|'''Establecer la zona horaria en nuestra consola/pasarela Ecowitt''']]
-<br />
 
 ==Configuración Protocolo Ecowitt - API Meteoclimatic==
 
