@@ -1,5 +1,5 @@
-*  [[Métodos de envío de datos a Meteoclimatic V3]]
-   *  [[Envío con API Meteoclimatic V3]]
+*  [[Métodos de consulta y envío de datos a Meteoclimatic V3]]
+   *  [[API Meteoclimatic V3]]
       *  [[Documentación API Meteoclimatic V3]]
       *  [[Utilidades para envío de datos con API Meteoclimatic V3]]
    *  [[Meteobot (heredado)]]
