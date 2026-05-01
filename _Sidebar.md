@@ -12,4 +12,6 @@
         *  [[Weather Display]]
         *  [[Wview]]
 *  [[Métodos de envío de datos a Meteoclimatic V3]]
-   *  [[Meteobot]]
+   *  [[Envío con API Meteoclimatic V3]]
+   *  [[Meteobot (heredado)]]
+   *  [[Envío directo sin ordenadores]]
