@@ -15,7 +15,7 @@ MeteoBOT se podrá encontrar en los logs de acceso a los servidores con la sigui
 ```
 
 ## Periodicidad de la lectura de datos
-**En Alba, Meteobot accede a los datos de cada estación cada 5 minutos**, a diferencia de lo que ocurría en Rainbow que era cada 15 minutos.
+### En Alba, Meteobot accede a los datos de cada estación cada 5 minutos**, a diferencia de lo que ocurría en Rainbow que era cada 15 minutos.
 
 ## Bloqueo de MeteoBOT
 En ocasiones, proveedores con exceso de celo o miedo, bloquean la IP de MeteoBOT, que puede ser también la de Meteoclimatic. En estos casos, Meteoclimatic nada puede hacer para leer estos datos de las estaciones de los usuarios. Si un usuario publica sus datos y estos no aparecen en la web, ni muestra avisos de error en su panel de control, puede ponerse en contacto con Meteoclimatic para encontrar alguna solución al respecto.
