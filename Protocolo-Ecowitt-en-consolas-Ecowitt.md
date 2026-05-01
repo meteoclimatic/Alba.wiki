@@ -80,4 +80,4 @@ En la pantalla principal del dispositivo, hacemos click en los 3 puntos que sale
 
 Recuerda hacer click en "SAVE"
 
-### IMPORTANTE: EN LA APP ECOWITT, la propia aplicación ya añade el / al principio del campo PATH. Por tanto, en la APP Ecowitt no debes escribir "/v3/ew......." sino "v3/ew....". 
+### IMPORTANTE: EN LA APP ECOWITT, la propia aplicación ya añade el / al principio del campo PATH. Por tanto, en la APP Ecowitt no debes escribir "/v3/station/......." sino "v3/station/....". 
