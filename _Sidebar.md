@@ -24,5 +24,5 @@
       *  [[Weather Display]]
       *  [[Wview]]
 *  [[Preguntas y temas frecuentes]]
-   *  [[La Plantilla Meteoclimatic (heredado)]]
+   *  [[La Plantilla Meteoclimatic]]
    *  [[La ventana última transmisión]]
