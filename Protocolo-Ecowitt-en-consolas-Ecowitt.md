@@ -17,12 +17,9 @@ Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar
 
 <img alt="Altitud" src="https://github.com/user-attachments/assets/26299afa-2f62-4151-a6cd-7efc60cf01fe" />
 
-### Zona horaria de nuestra consola/pasarela
-* Es absolutamente recomendable que la zona horaria de nuestra consola/pasarela esté en UTC. Cada consola o pasarela puede tener una forma diferente de establecer la zona horaria UTC
-  * En las consolas tipo WS2910 hay que establecerlo en https://ecowitt.net en la opción Devices del menú principal
-  * En las consolas tipo HP2550 se hace en la propia consola
-  * En las consolas más modernas y en todas las pasarelas, se puede hacer desde la APP WSView+ o la APP Ecowitt. También lo puedes hacer desde el interface Web de la que disponen algunas consolas y pasarelas.
-* En Meteoclimatic es necesario que la configuración de la estación esté en UTC dado que estas estaciones **envían siempre la hora en dicha zona horaria**
+### Zona horaria de nuestra consola
+* Es absolutamente recomendable que la zona horaria de nuestra consola esté en UTC. Cada consola o pasarela puede tener una forma diferente de establecer la zona horaria UTC
+* En Meteoclimatic es **obligatorio** que la configuración de la estación esté en UTC dado que estas estaciones no envían información de la hora de los datos, enviando un escueto "dateutc = now"
 
 <img alt="zona horaria utc" src="https://github.com/user-attachments/assets/3fd4e8c4-b3aa-4544-bf67-bf902f820ebe" />
 
@@ -31,7 +28,7 @@ Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar
 
 <img alt="software" src="https://github.com/user-attachments/assets/2046f819-5f03-4856-9086-1dcc7de1c007" />
 
-## Configuración Protocolo Ecowitt en las consolas y pasarelas Ecowitt
+## Configuración Protocolo Wunderground en la consola
 
 Para configurar la consola con los datos necesarios para enviar datos a Meteoclimatic, iremos la configuración de la estación en Meteoclimatic y seleccionaremos la pestaña "API"
 
@@ -39,45 +36,8 @@ Para configurar la consola con los datos necesarios para enviar datos a Meteocli
 
 Al seleccionar API, automáticamente nos saldrá la configuración de las API para los protocolos Ecowitt, Wunderground y API WeatherLink Live
 
-Seleccionamos el Protocolo Ecowitt en el desplagable y tendremos todos los datos que debemos introducir en la consola o la pasarela, incluyendo el nombre del servidor, el código de estación, la APIkey, el puerto de destino y la frecuencia de envíos.
+Seleccionamos el Protocolo Wunderground en el desplagable y tendremos todos los datos que debemos introducir en la consola o la pasarela, incluyendo el nombre del servidor, el código de estación, la APIkey, el puerto de destino y la frecuencia de envíos.
 
-<img alt="api-2" src="https://github.com/user-attachments/assets/f2a89c6f-4b17-414a-b524-11d25c54021c" />
+## Hacer mención a la presión
 
-Ahora solo queda introducir estos datos en la consola o pasarela, mediante la APP WSView+, la APP Ecowitt o el interface WEB que muchas consolas y pasarelas disponen para facilitar este trabajo.
-
-A continuación se indica como se introducen estos datos en la consola o pasarela mediante las aplicaciones WSView+ y Ecowitt.
-
-### No obstante, advertimos que es a título informativo, ya que estas aplicaciones para móvil pueden cambiar mucho de una versión a otra.
-
-## Interface WEB
-Una vez entramos en la página de configuración del interface Web de la consola o pasarela, seleccionamos Weather Services
-
-<img width="500" alt="webui-1" src="https://github.com/user-attachments/assets/2b2696e9-510d-4b7e-86a9-f0a2c5f6dffc" />
-<img width="500" alt="webui-2" src="https://github.com/user-attachments/assets/f8fd9e27-631d-4539-b825-884bc51fbd7d" />
-
-* Bajamos hasta la sección Customized
-* Seleccionamos "Customized Enable"
-* Seleccionamos "Protocol Type Same As Ecowitt"
-* Introduciremos los datos de Hostname, Path, Port y Upload Interval
-
-Recuerda grabar los cambios usando el botón "SAVE"
-
-## APP WSView+
-
-En la pantalla principal del dispositivo, hacemos click en "More" arriba a la derecha, seleccionamos "Weather Services".
-
-A continuación en la parte superior de la pantalla nos aparecen los servicios a los que podemos subir datos, vamos desplazándonos a la derecha hasta que vemos "Customized". Hacemos click en "Enable", hacemos click en "Ecowitt" y a continuación introducimos los datos.
-
-Recuerda hacer click en "SAVE" arriba a la derecha. De lo contrario todo el proceso se perderá.
-<br /><br>
-
-
-## APP ECOWITT
-
-En la APP Ecowitt es parecido pero algo diferente.
-
-En la pantalla principal del dispositivo, hacemos click en los 3 puntos que salen arriba a la derecha, seleccionamos "Others", A continuación hacemos click en "DIY Upload Servers". A continuación seleccionamos "Customized", y por último seleccionamos "Ecowitt" donde dice Protocol Type Same as , y más abajo introducimos los datos.
-
-Recuerda hacer click en "SAVE"
-
-### IMPORTANTE: EN LA APP ECOWITT, la propia aplicación ya añade el / al principio del campo PATH. Por tanto, en la APP Ecowitt no debes escribir "/v3/station/......." sino "v3/station/....". 
+Ahora solo queda introducir estos datos en la consola o pasarela, mediante la APP que utilice tu consola
