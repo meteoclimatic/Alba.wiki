@@ -23,3 +23,5 @@
       *  [[WeeWX]]
       *  [[Weather Display]]
       *  [[Wview]]
+*  [[Preguntas y temas frecuentes]]
+   *  [[La ventana última transmisión]]
