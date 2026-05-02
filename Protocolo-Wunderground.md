@@ -4,11 +4,13 @@ El protocolo Wunderground es el estándar de envío de datos de las estaciones W
 
 Este protocolo de envío de datos no tiene sentido usarlo más que en estaciones de bajo coste como:
 
-* Bresser (**ojo, no todos los modelos aceptan el envío a servidores meteorológicos que no sean Wunderground**)
+* Bresser 
 * Vevor
 * National Geographic
 * Algunos modelos de Sainlogic
 * Etc
+
+### Es importante saber que no todos los modelos  de estas marcas aceptan el envío a servidores meteorológicos que no sean Wunderground
 
 ### Las estaciones Ecowitt no deben usar este protocolo. Deben usar el protocolo Ecowitt, que es mucho más completo.
 
@@ -33,19 +35,14 @@ Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar
 
 ### Zona horaria de nuestra consola/pasarela
 * Es absolutamente recomendable que la zona horaria de nuestra consola/pasarela esté en UTC. Cada consola o pasarela puede tener una forma diferente de establecer la zona horaria UTC
-  * En las consolas tipo WS2910 hay que establecerlo en https://ecowitt.net en la opción Devices del menú principal
-  * En las consolas tipo HP2550 se hace en la propia consola
-  * En las consolas más modernas y en todas las pasarelas, se puede hacer desde la APP WSView+ o la APP Ecowitt. También lo puedes hacer desde el interface Web de la que disponen algunas consolas y pasarelas.
-* En Meteoclimatic es necesario que la configuración de la estación esté en UTC dado que estas estaciones **envían siempre la hora en dicha zona horaria**
-
-<img alt="zona horaria utc" src="https://github.com/user-attachments/assets/3fd4e8c4-b3aa-4544-bf67-bf902f820ebe" />
+* En Meteoclimatic es oligatorio que la configuración de la estación esté en UTC 
 
 ### Software
 * Aunque no es imprescindible, conviene marcar "Sin Software" en la sección "Estación" de la configuración en Meteoclimatic
 
 <img alt="software" src="https://github.com/user-attachments/assets/2046f819-5f03-4856-9086-1dcc7de1c007" />
 
-## Configuración Protocolo Ecowitt en las consolas y pasarelas Ecowitt
+## Configuración Protocolo Wunderground en las consolas
 
 Para configurar la consola con los datos necesarios para enviar datos a Meteoclimatic, iremos la configuración de la estación en Meteoclimatic y seleccionaremos la pestaña "API"
 
@@ -53,7 +50,7 @@ Para configurar la consola con los datos necesarios para enviar datos a Meteocli
 
 Al seleccionar API, automáticamente nos saldrá la configuración de las API para los protocolos Ecowitt, Wunderground y API WeatherLink Live
 
-Seleccionamos el Protocolo Ecowitt en el desplagable y tendremos todos los datos que debemos introducir en la consola o la pasarela, incluyendo el nombre del servidor, el código de estación, la APIkey, el puerto de destino y la frecuencia de envíos.
+Seleccionamos el Protocolo Wunderground en el desplegable y tendremos todos los datos que debemos introducir en la consola, incluyendo el nombre del servidor, el código de estación, la APIkey, el puerto de destino y la frecuencia de envíos.
 
 <img alt="api-2" src="https://github.com/user-attachments/assets/f2a89c6f-4b17-414a-b524-11d25c54021c" />
 
