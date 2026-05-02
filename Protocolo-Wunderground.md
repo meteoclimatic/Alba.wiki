@@ -52,43 +52,11 @@ Al seleccionar API, automáticamente nos saldrá la configuración de las API pa
 
 Seleccionamos el Protocolo Wunderground en el desplegable y tendremos todos los datos que debemos introducir en la consola, incluyendo el nombre del servidor, el código de estación, la APIkey, el puerto de destino y la frecuencia de envíos.
 
-<img alt="api-2" src="https://github.com/user-attachments/assets/f2a89c6f-4b17-414a-b524-11d25c54021c" />
+<img alt="wunderground" src="https://github.com/user-attachments/assets/ce0d44df-5e6f-4fac-a926-33e864354a28" />
 
-Ahora solo queda introducir estos datos en la consola o pasarela, mediante la APP WSView+, la APP Ecowitt o el interface WEB que muchas consolas y pasarelas disponen para facilitar este trabajo.
+Como puedes observar, aparece un campo llamado "Calibración del barómetro". Aquí tienes que indicar el offset de presión relativa que has introducido en tu consola para calcular la presión relativa. NO EL OFFSET DE PRESIÓN ABSOLUTA. **Si no sabes ese valor, o no sabes como obtenerlo introduce la letra W en ese campo. **
 
-A continuación se indica como se introducen estos datos en la consola o pasarela mediante las aplicaciones WSView+ y Ecowitt.
+Ahora solo queda introducir estos datos en la consola o pasarela, mediante la APP que utilice la consola. 
 
-### No obstante, advertimos que es a título informativo, ya que estas aplicaciones para móvil pueden cambiar mucho de una versión a otra.
-
-## Interface WEB
-Una vez entramos en la página de configuración del interface Web de la consola o pasarela, seleccionamos Weather Services
-
-<img width="500" alt="webui-1" src="https://github.com/user-attachments/assets/2b2696e9-510d-4b7e-86a9-f0a2c5f6dffc" />
-<img width="500" alt="webui-2" src="https://github.com/user-attachments/assets/f8fd9e27-631d-4539-b825-884bc51fbd7d" />
-
-* Bajamos hasta la sección Customized
-* Seleccionamos "Customized Enable"
-* Seleccionamos "Protocol Type Same As Ecowitt"
-* Introduciremos los datos de Hostname, Path, Port y Upload Interval
-
-Recuerda grabar los cambios usando el botón "SAVE"
-
-## APP WSView+
-
-En la pantalla principal del dispositivo, hacemos click en "More" arriba a la derecha, seleccionamos "Weather Services".
-
-A continuación en la parte superior de la pantalla nos aparecen los servicios a los que podemos subir datos, vamos desplazándonos a la derecha hasta que vemos "Customized". Hacemos click en "Enable", hacemos click en "Ecowitt" y a continuación introducimos los datos.
-
-Recuerda hacer click en "SAVE" arriba a la derecha. De lo contrario todo el proceso se perderá.
-<br /><br>
-
-
-## APP ECOWITT
-
-En la APP Ecowitt es parecido pero algo diferente.
-
-En la pantalla principal del dispositivo, hacemos click en los 3 puntos que salen arriba a la derecha, seleccionamos "Others", A continuación hacemos click en "DIY Upload Servers". A continuación seleccionamos "Customized", y por último seleccionamos "Ecowitt" donde dice Protocol Type Same as , y más abajo introducimos los datos.
-
-Recuerda hacer click en "SAVE"
-
-### IMPORTANTE: EN LA APP ECOWITT, la propia aplicación ya añade el / al principio del campo PATH. Por tanto, en la APP Ecowitt no debes escribir "/v3/station/......." sino "v3/station/....". 
+### ATENCIÓN. HAY CONSOLAS QUE NO ADMITEN INTRODUCIR EL CAMPO PATH Y ASUMEN AUTOMÁTICAMENTE EL QUE MARCÓ WUNDERGROUND POR DEFECTO. NO TE PREOCUPES.
+### Si es tu caso, introduce el Hostname, el Station ID, la Station Key, el puerto y el upload interval como se indica en la pantalla API de la configuración 
