@@ -3,7 +3,7 @@
    *  [[API Meteoclimatic V3]]
       *  [[Documentación API Meteoclimatic V3]]
       *  [[Utilidades para envío de datos con API Meteoclimatic V3]]
-   *  [[Meteobot (heredado)]]
+   *  [[Meteobot]]
    *  [[Envío directo sin ordenadores]]
       *  [[WeatherLink Live]]
       *  [[Protocolo Ecowitt]]
