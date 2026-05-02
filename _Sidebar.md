@@ -10,7 +10,7 @@
          *  [[Protocolo Ecowitt en consolas Ecowitt]]
       *  [[Protocolo Wunderground]]
       *  [[Cloud Ecowitt.net]]
-*  [[La Plantilla Meteoclimatic (heredado)]]
+
 *  [[Software de Gestión de Estaciones Meteorológicas]]
    *  [[Windows]]
       *  [[CumulusMX]]
@@ -24,4 +24,5 @@
       *  [[Weather Display]]
       *  [[Wview]]
 *  [[Preguntas y temas frecuentes]]
+   *  [[La Plantilla Meteoclimatic (heredado)]]
    *  [[La ventana última transmisión]]
