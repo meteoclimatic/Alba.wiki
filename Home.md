@@ -1,6 +1,6 @@
 Bienvenido a la Wiki de Meteoclimatic (Alba)
 
-Alba es la nueva imagen de Meteoclimatic desde xxxxx de 2026
+Alba es la nueva imagen de Meteoclimatic sustituyendo a Rainbow, versión veterana que ya necesita una jubilación bien merecida.
 
 Los temas tratados los podrás ver en el menú de esta Wiki
 
