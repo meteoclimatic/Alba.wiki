@@ -49,15 +49,64 @@ Tan solo te queda seleccionar la opción de "Guardar". Al hacerlo te saldrá un 
 Y ya está.
 
 
+***
+
+
 ## Como obtener los datos de MAC/IMEI, Api Key y Application Key
 
 Todos los datos necesarios, los puedes obtener de la web https://ecowitt.net
 
+Para ello, debes acceder a tu cuenta en https://ecowitt.net 
+
+Una vez identificados correctamente, lo que vemos es el escritorio.
+
 <img src="https://github.com/user-attachments/assets/39a9e072-4199-4f81-84ee-3338529c7c05" />
+
+Para obtener la dirección MAC o el IMEI de la consola o pasarela, debes pulsar en el menú que está en la parte superior izquierda (3 rayas)
+
+Veremos el siguiente menú. Selecciona "Devices"
+
 <img src="https://github.com/user-attachments/assets/a0b1a788-31a8-4f78-b4a0-c6d6cb990b80" />
+
+A continuación aparecerán todas las consolas y pasarelas que tenemos registradas. Nos fijaremos en la que queremos utilizar para enviar datos a Meteoclimatic.
+
 <img src="https://github.com/user-attachments/assets/5b22f72b-d89c-4333-9e80-3330d2bae85c" />
+
+Apunta la dirección MAC o el código IMEI.
+
+Para obtener la Api Key o la Application Key, desde el escritorio, seleccionaremos el menú que aparece en el extremo opuesto del escritorio, arriba a la derecha, aparecerá nuestro nombre de usuario y un icono de imagen de cuenta. Posiciónate sobre ellos y aparecerá un desplegable. Selecciona "Profile"
+
 <img src="https://github.com/user-attachments/assets/7c4933b4-053d-4e73-8bc4-b1d423c72b4e" />
 <img src="https://github.com/user-attachments/assets/39d9a2c0-302f-439a-bac6-89fb5a107ee7" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
