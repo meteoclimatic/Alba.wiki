@@ -1,5 +1,3 @@
-# EN DESARROLLO
-
 <img width="450" height="338" alt="EN CONSTRUCCION" src="https://github.com/user-attachments/assets/99034a1b-1b40-4f39-9edf-8d7ac9d1e745" />
 
 Con la entrada en funcionamiento de Alba, Meteoclimatic te ofrece la posibilidad de enviar datos desde tu estación Ecowitt o compatible sin tocar absolutamente nada en la configuración de la consola/pasarela. Para ello, se utilizan los datos que están almacenados en ecowitt.net a los que Meteoclimatic accede mediante la API que Ecowitt tiene especialmente dedicada para este asunto.
@@ -50,72 +48,6 @@ Y ya está.
 
 
 ***
-
-
-## Como obtener los datos de MAC/IMEI, Api Key y Application Key
-
-Todos los datos necesarios, los puedes obtener de la web https://ecowitt.net
-
-Para ello, debes acceder a tu cuenta en https://ecowitt.net 
-
-Una vez identificados correctamente, lo que vemos es el escritorio.
-
-<img src="https://github.com/user-attachments/assets/39a9e072-4199-4f81-84ee-3338529c7c05" />
-
-Para obtener la dirección MAC o el IMEI de la consola o pasarela, debes pulsar en el menú que está en la parte superior izquierda (3 rayas)
-
-Veremos el siguiente menú. Selecciona "Devices"
-
-<img src="https://github.com/user-attachments/assets/a0b1a788-31a8-4f78-b4a0-c6d6cb990b80" />
-
-A continuación aparecerán todas las consolas y pasarelas que tenemos registradas. Nos fijaremos en la que queremos utilizar para enviar datos a Meteoclimatic.
-
-<img src="https://github.com/user-attachments/assets/5b22f72b-d89c-4333-9e80-3330d2bae85c" />
-
-Apunta la dirección MAC o el código IMEI.
-
-Para obtener la Api Key o la Application Key, desde el escritorio, seleccionaremos el menú que aparece en el extremo opuesto del escritorio, arriba a la derecha, aparecerá nuestro nombre de usuario y un icono de imagen de cuenta. Posiciónate sobre ellos y aparecerá un desplegable. Selecciona "Profile"
-
-<img src="https://github.com/user-attachments/assets/7c4933b4-053d-4e73-8bc4-b1d423c72b4e" />
-
-Al seleccionar "Profile" nos aparecerá la siguiente pantalla con todos los datos necesarios. En esta imagen de muestra, el usuario ya tenía generada una Api Key y una Application Key. Tan solo habría que copiarlas para terminar el proceso.
-
-<img src="https://github.com/user-attachments/assets/39d9a2c0-302f-439a-bac6-89fb5a107ee7" />
-
-Si no están generadas, el proceso es muy simple:
-* Haces click sobre Create ApiKey. Te preguntará por "Label", pon el nombre que quieras, por ejemplo "Meteoclimatic". Dado que puedes tener múltiples Apikey y Application Key, la etiqueta te sirve para identificarlos. Selecciona Api Key en Type. Al pulsar en "Save" la web de Ecowitt te generará un Api Key que podrás ver a continuación.
-* Tras generar el Api Key, tenemos que generar el Application Key. El proceso es idéntico. En Label puedes poner Meteoclimatic, en Type tienes que indicar Application Key y tendrás que poner una descripción, por por ejemplo "envío a Meteoclimatic". Pulsa en "Save y habrás terminado el proceso.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 En este artículo vamos a describir como configurar nuestras consolas y pasarelas Ecowitt (y sus clónicas) para enviar datos a Meteoclimatic:
 
@@ -200,3 +132,96 @@ En la pantalla principal del dispositivo, hacemos click en los 3 puntos que sale
 Recuerda hacer click en "SAVE"
 
 ### IMPORTANTE: EN LA APP ECOWITT, la propia aplicación ya añade el / al principio del campo PATH. Por tanto, en la APP Ecowitt no debes escribir "/v3/station/......." sino "v3/station/....". 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+***
+
+## Como obtener los datos de MAC/IMEI, Api Key y Application Key
+
+Todos los datos necesarios, los puedes obtener de la web https://ecowitt.net
+
+Para ello, debes acceder a tu cuenta en https://ecowitt.net 
+
+Una vez identificados correctamente, lo que vemos es el escritorio.
+
+<img src="https://github.com/user-attachments/assets/39a9e072-4199-4f81-84ee-3338529c7c05" />
+
+Para obtener la dirección MAC o el IMEI de la consola o pasarela, debes pulsar en el menú que está en la parte superior izquierda (3 rayas)
+
+Veremos el siguiente menú. Selecciona "Devices"
+
+<img src="https://github.com/user-attachments/assets/a0b1a788-31a8-4f78-b4a0-c6d6cb990b80" />
+
+A continuación aparecerán todas las consolas y pasarelas que tenemos registradas. Nos fijaremos en la que queremos utilizar para enviar datos a Meteoclimatic.
+
+<img src="https://github.com/user-attachments/assets/5b22f72b-d89c-4333-9e80-3330d2bae85c" />
+
+Apunta la dirección MAC o el código IMEI.
+
+Para obtener la Api Key o la Application Key, desde el escritorio, seleccionaremos el menú que aparece en el extremo opuesto del escritorio, arriba a la derecha, aparecerá nuestro nombre de usuario y un icono de imagen de cuenta. Posiciónate sobre ellos y aparecerá un desplegable. Selecciona "Profile"
+
+<img src="https://github.com/user-attachments/assets/7c4933b4-053d-4e73-8bc4-b1d423c72b4e" />
+
+Al seleccionar "Profile" nos aparecerá la siguiente pantalla con todos los datos necesarios. En esta imagen de muestra, el usuario ya tenía generada una Api Key y una Application Key. Tan solo habría que copiarlas para terminar el proceso.
+
+<img src="https://github.com/user-attachments/assets/39d9a2c0-302f-439a-bac6-89fb5a107ee7" />
+
+Si no están generadas, el proceso es muy simple:
+* Haces click sobre Create ApiKey. Te preguntará por "Label", pon el nombre que quieras, por ejemplo "Meteoclimatic". Dado que puedes tener múltiples Apikey y Application Key, la etiqueta te sirve para identificarlos. Selecciona Api Key en Type. Al pulsar en "Save" la web de Ecowitt te generará un Api Key que podrás ver a continuación.
+* Tras generar el Api Key, tenemos que generar el Application Key. El proceso es idéntico. En Label puedes poner Meteoclimatic, en Type tienes que indicar Application Key y tendrás que poner una descripción, por por ejemplo "envío a Meteoclimatic". Pulsa en "Save y habrás terminado el proceso.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
