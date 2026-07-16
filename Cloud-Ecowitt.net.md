@@ -34,12 +34,24 @@ Antes de nada, necesitas solo 3 datos que podrás encontrar en tu cuenta de http
 
 Para introducir los datos, ve a la configuración de la estación y pulsa en la pestaña **API**
 
-<img width="450" src="https://github.com/user-attachments/assets/31696dbd-f6d7-4ca0-b9fa-3d8e59c437a8" />
+<img width="800" src="https://github.com/user-attachments/assets/31696dbd-f6d7-4ca0-b9fa-3d8e59c437a8" />
 
-En el desplegable titulado "Protocolo de envío que vas a utilizar", selecciona "Ecowitt Cloud"
-<img src="https://github.com/user-attachments/assets/f0468a03-db59-402a-a3eb-d073515988ca" />
+En el desplegable titulado "Protocolo de envío que vas a utilizar", selecciona "Ecowitt Cloud", automáticamente se desplegarán los campos necesarios para introducir más datos.
+
+* En identificador, debes seleccionar si vas a introducir una MAC (estaciones Wifi) o un IMEI (estaciones 3G/4G)
+* En API Key debes introducir el Api Key que te haya asignado Ecowitt
+* En Application Key debes introducir el Application Key que te haya asignado Ecowitt
+
+<img width="600" src="https://github.com/user-attachments/assets/f0468a03-db59-402a-a3eb-d073515988ca" />
+
+Tan solo te queda seleccionar la opción de "Guardar". Al hacerlo te saldrá un mensaje confirmando que se ha grabado y que Meteoclimatic accederá periódicamente para leer los datos.
+
+Y ya está.
+
 
 ## Como obtener los datos de MAC/IMEI, Api Key y Application Key
+
+Todos los datos necesarios, los puedes obtener de la web https://ecowitt.net
 
 <img src="https://github.com/user-attachments/assets/39a9e072-4199-4f81-84ee-3338529c7c05" />
 <img src="https://github.com/user-attachments/assets/a0b1a788-31a8-4f78-b4a0-c6d6cb990b80" />
