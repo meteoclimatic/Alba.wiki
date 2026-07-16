@@ -1,5 +1,6 @@
 # EN DESARROLLO
 
+<img width="450" height="338" alt="EN CONSTRUCCION" src="https://github.com/user-attachments/assets/99034a1b-1b40-4f39-9edf-8d7ac9d1e745" />
 
 Con la entrada en funcionamiento de Alba, Meteoclimatic te ofrece la posibilidad de enviar datos desde tu estación Ecowitt o compatible sin tocar absolutamente nada en la configuración de la consola/pasarela. Para ello, se utilizan los datos que están almacenados en ecowitt.net a los que Meteoclimatic accede mediante la API que Ecowitt tiene especialmente dedicada para este asunto.
 
