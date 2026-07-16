@@ -33,7 +33,8 @@ Antes de nada, necesitas solo 3 datos que podrás encontrar en tu cuenta de http
 **Si no los conoces, no te preocupes, más abajo te diremos como obtenerlos. Es extremadamente sencillo.**
 
 Para introducir los datos, ve a la configuración de la estación y pulsa en la pestaña **API**
-<img src="https://github.com/user-attachments/assets/31696dbd-f6d7-4ca0-b9fa-3d8e59c437a8" />
+
+<img width="450" src="https://github.com/user-attachments/assets/31696dbd-f6d7-4ca0-b9fa-3d8e59c437a8" />
 
 En el desplegable titulado "Protocolo de envío que vas a utilizar", selecciona "Ecowitt Cloud"
 <img src="https://github.com/user-attachments/assets/f0468a03-db59-402a-a3eb-d073515988ca" />
