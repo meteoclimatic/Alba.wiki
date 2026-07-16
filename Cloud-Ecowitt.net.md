@@ -77,9 +77,14 @@ Apunta la dirección MAC o el código IMEI.
 Para obtener la Api Key o la Application Key, desde el escritorio, seleccionaremos el menú que aparece en el extremo opuesto del escritorio, arriba a la derecha, aparecerá nuestro nombre de usuario y un icono de imagen de cuenta. Posiciónate sobre ellos y aparecerá un desplegable. Selecciona "Profile"
 
 <img src="https://github.com/user-attachments/assets/7c4933b4-053d-4e73-8bc4-b1d423c72b4e" />
+
+Al seleccionar "Profile" nos aparecerá la siguiente pantalla con todos los datos necesarios. En esta imagen de muestra, el usuario ya tenía generada una Api Key y una Application Key. Tan solo habría que copiarlas para terminar el proceso.
+
 <img src="https://github.com/user-attachments/assets/39d9a2c0-302f-439a-bac6-89fb5a107ee7" />
 
-
+Si no están generadas, el proceso es muy simple:
+* Haces click sobre Create ApiKey. Te preguntará por "Label", pon el nombre que quieras, por ejemplo "Meteoclimatic". Dado que puedes tener múltiples Apikey y Application Key, la etiqueta te sirve para identificarlos. Selecciona Api Key en Type. Al pulsar en "Save" la web de Ecowitt te generará un Api Key que podrás ver a continuación.
+* Tras generar el Api Key, tenemos que generar el Application Key. El proceso es idéntico. En Label puedes poner Meteoclimatic, en Type tienes que indicar Application Key y tendrás que poner una descripción, por por ejemplo "envío a Meteoclimatic". Pulsa en "Save y habrás terminado el proceso.
 
 
 
