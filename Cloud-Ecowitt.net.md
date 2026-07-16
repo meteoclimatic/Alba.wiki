@@ -74,6 +74,40 @@ Te devolverá la lista de estaciones con diversa información, entre ellas la zo
 
 Si alguna te aparece con GMT, recuerda que GMT y UTC son "lo mismo"
 
+`{
+  "code": 0,
+  "msg": "éxito",
+  "time": "1784225816",
+  "data": {
+    "total": 4,
+    "totalPage": 1,
+    "pageNum": 1,
+    "list": [
+      {
+        "id": XXXXX,
+        "name": "XXXXXXXXXXXXX",
+        "mac": "XX:XX:XX:XX:XX:XX",
+        "type": 1,
+        "date_zone_id": "UTC",
+        "createtime": 1773215833,
+        "longitude": -3,
+        "latitude": 40,
+        "stationtype": "GW3000A_V1.2.2",
+        "iotdevice_list": []
+      },
+      {
+        "id": XXXXXX,
+        "name": "xxxxxxxx",
+        "mac": "XX:XX:XX:XX:XX:XX",
+        "type": 1,
+        "date_zone_id": "Etc/UTC",
+        "createtime": 1721925418,
+        "longitude": -3,
+        "latitude": 40,
+        "stationtype": "GW2000A_V3.3.2",
+        "iotdevice_list": []
+      }`
+
 ### Software
 * Aunque no es imprescindible, conviene marcar "Sin Software" en la sección "Estación" de la configuración en Meteoclimatic
 
