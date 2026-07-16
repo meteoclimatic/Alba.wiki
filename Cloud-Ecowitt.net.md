@@ -49,31 +49,20 @@ Y ya está.
 
 ***
 
-En este artículo vamos a describir como configurar nuestras consolas y pasarelas Ecowitt (y sus clónicas) para enviar datos a Meteoclimatic:
-
-* De manera directa
-* Sin intermediarios
-* Enviando datos cada minuto
-* La pasarela WS6006 no dispone de dicho protocolo, deberás usar el protocolo Wunderground
-
-## Pasos previos
-
-Antes de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar atención a una serie de puntos para evitar problemas posteriores.
+Como las estaciones que envían datos mediante el Protocolo Ecowitt o el Protocolo Wunderground, además de configurar el envío de nuestros datos a Meteoclimatic, debemos prestar atención a una serie de puntos para evitar problemas posteriores.
 
 ### Calibración de la presión absoluta
-* **El valor del Offset de la presión absoluta en la consola debe ser cero**
+* **El valor del Offset de la presión absoluta en la consola o pasarel debe ser cero**
 
 ### Altitud declarada en Meteoclimatic
-* Comprueba que la altitud declarada en Meteoclimatic es correcta. Es muy importante dado que Meteoclimatic no utiliza la presión relativa que envían estos dispositivos. **Utiliza la presión absoluta, compensado con la temperatura media de las últimas 12 horas y la altitud del sensor barométrico.**
+* Comprueba que la altitud declarada en Meteoclimatic es correcta. Es muy importante dado que Meteoclimatic no utiliza la presión relativa que envían estos dispositivos. **Utiliza la presión absoluta, compensada con la temperatura media de las últimas 12 horas y la altitud del sensor barométrico.**
 
 <img alt="Altitud" src="https://github.com/user-attachments/assets/26299afa-2f62-4151-a6cd-7efc60cf01fe" />
 
 ### Zona horaria de nuestra consola/pasarela
-* Es absolutamente recomendable que la zona horaria de nuestra consola/pasarela esté en UTC. Cada consola o pasarela puede tener una forma diferente de establecer la zona horaria UTC
-  * En las consolas tipo WS2910 hay que establecerlo en https://ecowitt.net en la opción Devices del menú principal
-  * En las consolas tipo HP2550 se hace en la propia consola
-  * En las consolas más modernas y en todas las pasarelas, se puede hacer desde la APP WSView+ o la APP Ecowitt. También lo puedes hacer desde el interface Web de la que disponen algunas consolas y pasarelas.
-* En Meteoclimatic es necesario que la configuración de la estación esté en UTC dado que estas estaciones **envían siempre la hora en dicha zona horaria**
+Una de las novedades de Alba, es que la zona horaria de la estación es irrelevante. Los datos se almacenan en la base de datos siempre en UTC de forma transparente para el usuario, pero los datos siempre se muestran en la zona horaria de la estación. Ya no es necesario que coincidan las zonas horarias de la consola y de lo seleccionado en Meteoclimatic.
+
+Por tanto, tan solo debes seleccionar la zona horaria correcta donde esté ubicada la estación para que los datos mostrados coincidan con el horario oficial.
 
 <img alt="zona horaria utc" src="https://github.com/user-attachments/assets/3fd4e8c4-b3aa-4544-bf67-bf902f820ebe" />
 
