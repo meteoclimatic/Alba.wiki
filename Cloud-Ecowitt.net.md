@@ -60,7 +60,11 @@ Como las estaciones que envían datos mediante el Protocolo Ecowitt o el Protoco
 <img alt="Altitud" src="https://github.com/user-attachments/assets/26299afa-2f62-4151-a6cd-7efc60cf01fe" />
 
 ### Zona horaria de nuestra consola/pasarela
-Una de las novedades de Alba, al contrario que en Rainbow, es que la zona horaria de la estación es irrelevante. Los datos se almacenan en la base de datos siempre en UTC de forma transparente para el usuario, pero los datos siempre se muestran en la zona horaria de la estación. Ya no es necesario que coincidan las zonas horarias de la consola y de lo seleccionado en Meteoclimatic.
+Debes indicar la zona horaria en la que envías datos.
+
+Si tu estación está en UTC, indica UTC, si está en otra zona, indica la zona en la que envías datos. De lo contrario habrá problemas.
+
+Puedes consultar la zona horaria en ecowitt.net, entrando en "Devices" tal como se ha dicho un poco más arriba.
 
 ### Software
 * Aunque no es imprescindible, conviene marcar "Sin Software" en la sección "Estación" de la configuración en Meteoclimatic
