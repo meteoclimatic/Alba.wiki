@@ -66,6 +66,14 @@ Si tu estación está en UTC, indica UTC, si está en otra zona, indica la zona 
 
 Puedes consultar la zona horaria en ecowitt.net, entrando en "Devices" tal como se ha dicho un poco más arriba.
 
+O si prefieres un sistema más rápido, abre una ventana en tu navegador e introduce esta URL
+
+`https://api.ecowitt.net/api/v3/device/list?api_key=tuapikeydeecowitt&application_key=tuapplicationkeydeecowitt`
+
+Te devolverá la lista de estaciones con diversa información, entre ellas la zona horaria.
+
+Si alguna te aparece con GMT, recuerda que GMT y UTC son "lo mismo"
+
 ### Software
 * Aunque no es imprescindible, conviene marcar "Sin Software" en la sección "Estación" de la configuración en Meteoclimatic
 
