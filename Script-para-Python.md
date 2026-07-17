@@ -9,3 +9,5 @@ Todas las instrucciones las encontrarás dentro del propio script.
 Lo tienes disponible aquí:
 
 https://github.com/meteoclimatic/API_V3/blob/main/api-meteoclimatic.py
+
+Si lo quieres descargar directamente, puedes descargarlo junto con el resto de utilidades para Windows y Linux en https://github.com/meteoclimatic/API_V3/archive/refs/heads/main.zip
