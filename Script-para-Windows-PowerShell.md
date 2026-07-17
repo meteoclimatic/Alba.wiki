@@ -5,3 +5,5 @@ Al igual que el fichero de lotes para CMD de Windows, utiliza la API V3 de Meteo
 El script para Powershell lo tienes disponible en:
 
 https://github.com/meteoclimatic/API_V3/blob/main/api-meteoclimatic.ps1
+
+Si lo quieres descargar directamente, puedes descargarlo junto con el resto de utilidades para Windows y Linux en https://github.com/meteoclimatic/API_V3/archive/refs/heads/main.zip
