@@ -1,4 +1,4 @@
-=== Programas de adquisición de datos ===
+# Programas de adquisición de datos
 
 Programas informáticos para distintas plataformas (Windows, Linux, OS/X). Todos los programas indicados en la tabla, permiten el envío de datos a Meteoclimatic, bien de forma directa, bien por '''[[FTP]]''' (a través de un servidor web), bien mediante algún script adicional.
 
