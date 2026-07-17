@@ -11,4 +11,4 @@
 ## Utilidades y Herramientas para enviar datos desde Software de Gestión
 
 * [[Visual Start Meteoclimatic]]
-* [[Script Windows]]
+* [[Script para PowerShell]]
