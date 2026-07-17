@@ -1,7 +1,3 @@
-
-{| class="wikitable"
-! width="250px" align="center" style="background:Lavender; color:Black"| Windows
-! width="250px" align="center" style="background:Lavender; color:Black"| Linux/OSX[http://wiki.meteoclimatic.net/wiki/Tutorial_de_Linux]
 |-
 |align="center" | [[CumulusMX]]|| align="center" | [[CumulusMX]]
 |-
