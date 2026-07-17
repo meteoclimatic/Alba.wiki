@@ -1,16 +1,11 @@
-|-
-|align="center" | [[CumulusMX]]|| align="center" | [[CumulusMX]]
-|-
-|align="center" | [[Weather Display]]||  align="center" | [[WeeWX]]
-|-
-| align="center" |[[WeatherLink|Weatherlink{{Obsoleto-small}}]]|| align="center" | [[Weather Display]]
-|-
-| align="center" |[[Virtual Weather Station|Virtual Weather Station{{Obsoleto-small}}]]|| align="center" | [[Meteohub]]
-|-
-|align="center" | [[Cumulus|Cumulus{{Obsoleto-small}}]]|| align="center" | [[WView|Wview{{Obsoleto-small}}]]
-|-
-
-|}
+*[[CumulusMX]]
+*[[Cumulus]]
+*[[WeeWX]]
+*[[Weather Display]]
+*[[WeatherLink]]
+*[[Virtual Weather Station]]
+*[[Meteohub]]
+*[[WView]]
 
 === Utilidades y Herramientas para enviar datos desde Software de Gestión ===
 
