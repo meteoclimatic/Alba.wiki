@@ -7,3 +7,5 @@ Los demás datos, como el código de estación, son obtenidos directamente del f
 El script para fichero de lotes lo tienes disponible en:
 
 https://github.com/meteoclimatic/API_V3/blob/main/meteoclimatic.bat
+
+Si lo quieres descargar directamente, puedes descargarlo junto con el resto de utilidades para Windows y Linux en https://github.com/meteoclimatic/API_V3/archive/refs/heads/main.zip
