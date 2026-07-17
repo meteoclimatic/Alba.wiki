@@ -1,6 +1,6 @@
-api-meteoclimatic.py es una rutina en Python para enviar los datos de tu estación meteorológica a Meteoclimatic mediante la API V3 de Meteoclimatic.
+api-meteoclimatic.sh es una rutina en Bash para enviar datos de tu estación meteorológica a Meteoclimatic mediante la API V3 de Meteoclimatic.
 
-Funciona con los códigos de estación y apikey de Alba Información dentro del propio script.
+Funciona con los códigos de estación y apikey de Alba Los datos a configurar los encontrarás dentro del propio script.
 
 Solo tienes que configurar la Api Key de Meteoclimatic/Alba y el nombre y directorio donde se encuentran los datos
 
