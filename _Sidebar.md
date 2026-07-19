@@ -4,12 +4,7 @@
       *  [[Documentación API Meteoclimatic V3]]
       *  [[Utilidades para envío de datos con API Meteoclimatic V3]]
    *  [[Meteobot]]
-   *  [[Envío directo sin ordenadores]]
-      *  [[WeatherLink Live]]
-      *  [[Protocolo Ecowitt]]
-         *  [[Protocolo Ecowitt en consolas Ecowitt]]
-      *  [[Protocolo Wunderground]]
-      *  [[Cloud Ecowitt.net]]
+   *  [[Envío directo sin usar ordenadores]]
 
 *  [[Software de Gestión de Estaciones Meteorológicas]]
 
