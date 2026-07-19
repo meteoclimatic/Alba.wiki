@@ -14,6 +14,3 @@
 *  [[Software de Gestión de Estaciones Meteorológicas]]
 
 *  [[Preguntas y temas frecuentes]]
-   *  [[La Plantilla Meteoclimatic]]
-   *  [[La ventana última transmisión]]
-   *  [[Estaciones Favoritas]]
