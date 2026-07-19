@@ -1,3 +1,3 @@
 *  [[La Plantilla Meteoclimatic]]
-*  [[La ventana última transmisión]]
+*  [[La ventana última transmisión]] (pendiente)
 *  [[Estaciones Favoritas]]
