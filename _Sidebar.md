@@ -12,17 +12,7 @@
       *  [[Cloud Ecowitt.net]]
 
 *  [[Software de Gestión de Estaciones Meteorológicas]]
-   *  [[Windows]]
-      *  [[CumulusMX]]
-      *  [[Weather Display]]
-      *  [[Weatherlink]]
-      *  [[Virtual Weather Station (VWS)]]
-      *  [[Cumulus]]
-   *  [[Linux / OSX]]
-      *  [[CumulusMX]]
-      *  [[WeeWX]]
-      *  [[Weather Display]]
-      *  [[Wview]]
+
 *  [[Preguntas y temas frecuentes]]
    *  [[La Plantilla Meteoclimatic]]
    *  [[La ventana última transmisión]]
