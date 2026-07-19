@@ -1,3 +1,7 @@
-*  [[La Plantilla Meteoclimatic]]
-*  [[La ventana última transmisión]] (pendiente)
-*  [[Estaciones Favoritas]]
+* Actualización de las estaciones
+  * [[Frecuencia de actualización]] (pendiente)
+  *  [[La Plantilla Meteoclimatic]]
+  *  [[La ventana última transmisión]] (pendiente)
+
+* Opciones de personalización de Alba
+  *  [[Estaciones Favoritas]]
