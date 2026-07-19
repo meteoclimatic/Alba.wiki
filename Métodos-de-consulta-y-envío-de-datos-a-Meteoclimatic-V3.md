@@ -3,4 +3,4 @@ Además de la WEB de Meteoclimatic, dispones de diferentes métodos para consult
 * [API Meteoclimatic V3 (Consulta y envío de datos)](https://github.com/meteoclimatic/Alba/wiki/API-Meteoclimatic-V3)
 * [Meteobot (envío de datos)](https://github.com/meteoclimatic/Alba/wiki/Meteobot-%28heredado%29)
 * [Envío directo sin ordenadores (envío de datos)](https://github.com/meteoclimatic/Alba/wiki/Env%C3%ADo-directo-sin-ordenadores)
-* [ppppp](test)
+* [[Compatibilidad sistemas antiguos Meteoclimatic]]
