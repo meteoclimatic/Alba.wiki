@@ -4,7 +4,7 @@ Estos sistemas son sencillos para el usuario, aunque pierden la flexibilidad y p
 
 Actualmente los sistemas de envío sin ordenador son los siguientes:
 
-*  [[WeatherLink Live]]
+*  [[WeatherLink Live]] (pendiente)
 *  [[Protocolo Ecowitt]]
 *  [[Protocolo Ecowitt en consolas Ecowitt]]
 *  [[Protocolo Wunderground]]
