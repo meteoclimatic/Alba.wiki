@@ -1,10 +1,9 @@
 <table>
-<tr>
-<td>
-<img width="465" height="474" alt="pastilla completa" align="right" src="https://github.com/user-attachments/assets/72fdaba5-287a-4671-8dcf-48462a2b672f" />
-<td><img width="414" height="280" alt="pastilla simple" align="right" src="https://github.com/user-attachments/assets/bbe07cc5-9225-44ec-9376-689a30ef280b" />
-</tr>
-/table>
+  <tr>
+    <td align="center"><img width="465" height="474" alt="pastilla completa" src="https://github.com/user-attachments/assets/72fdaba5-287a-4671-8dcf-48462a2b672f" /><br>Pastilla completa</td>
+    <td align="center"><img width="414" height="280" alt="pastilla simple" align="right" src="https://github.com/user-attachments/assets/bbe07cc5-9225-44ec-9376-689a30ef280b" /><br>Pastilla simple</td>
+  </tr>
+</table>
 
 Meteoclimatic, a las estaciones que envían datos, les proporciona automáticamente un gráfico (conocida históricamente como "pastilla") con los datos actuales de la estación.
 
