@@ -5,12 +5,13 @@
   </tr>
 </table>
 
-Meteoclimatic, a las estaciones que envían datos, les proporciona automáticamente un gráfico (conocida históricamente como "pastilla") con los datos actuales de la estación.
+Meteoclimatic proporciona a las estaciones que envían datos un gráfico (conocida históricamente como "pastilla") con los datos de la estación en la última actualización.
 
 Esta pastilla puede ser usada por cualquiera para ser insertada en su web, o en cualquier sitio de Internet que admitan scripts.
 
+Hay dos tipos de pastilla. La completa y la simple.
 
-Los datos que aparecen en la pastilla son:
+## Los datos que aparecen en la pastilla completa son:
 
 * El logo de Meteoclimatic
 * El nombre de la estación
@@ -19,16 +20,24 @@ Los datos que aparecen en la pastilla son:
 * Velocidad del viento
 * Fecha y hora de la última actualización
 
-Existe una versión abreviada que suministra los siguientes datos:
+## La pastilla simple facilita los siguientes datos:
 
 * El logo de Meteoclimatic
 * El nombre de la estación
 * Temperatura
 * Fecha y hora de la última actualización
 
+# Características de las pastillas Meteoclimatic:
 
+* Disponible en varios idiomas.
+* El color de fondo cambia en función de la temperatura registrada por la estación en la última actualización.
+* Actualización automática de la plantilla. No hace falta refrescar la pantalla del navegador web.
+* La pastilla enlaza con el escritorio de la estación en Meteoclimatic.
 
+# Como conseguir tu pastilla Meteoclimatic
 
-Igualmente, la pastilla está disponible en múltiples idiomas.
+Para obtener el código solo tienes que ir a la consola de cada estación. Verás un menú que dice "Pastilla".
 
-Para obtener el código solo tienes que ir a la consola de cada estación
+Allí verás las opciones que ofrezca Meteoclimatic en cada momento y el código que puedes copiar para pegar en tu página web.
+
+<img width="800" alt="pastilla" src="https://github.com/user-attachments/assets/0acb0182-f36c-424b-8141-26babf0f14a1" />
