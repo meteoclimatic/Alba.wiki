@@ -5,4 +5,6 @@
   *  [[La ventana última transmisión]]
 
 * Opciones de personalización de Alba
+
   *  [[Estaciones Favoritas]]
+  *  [[Fotografías de tu estación]]
