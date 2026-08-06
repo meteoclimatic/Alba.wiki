@@ -1,6 +1,7 @@
 Cuando necesites cambiar la ubicación de la estación, debes hacer lo siguiente:
 
 * **Si la estación tuviera sello de calidad, obligatoriamente debes solicitar nueva auditoría. Siempre. Aunque el cambio de ubicación sea a dos metros de la ubicación original.**
+* Modificar las fotografías de la instalación.
 * Modificar los datos en la configuración de la estación si fuera necesario:
   * Código Postal y Población
   * Nombre asignado
