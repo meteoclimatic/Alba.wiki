@@ -7,3 +7,4 @@ Las 3 posibles situaciones de una estación en Meteoclimatic son:
 <tr><td>Bloqueada<td>Las estaciones bloqueadas, lo son por acción directa de los administradores de Meteoclimatic por diferentes motivos, principalmente por ausencia de datos durante mucho tiempo o muy mala calidad de datos. Un observador no puede sacar de esta situación a su estación. Tampoco puede modificar los datos de la estación. Si necesitas hacer algún cambio en la estación bloqueada o volver a enviar datos, ponte en contacto con los administradores en el Foro Meteoclimatic.
 </table>
 
+Si por alguna razón un observador necesita "ocultar" temporalmente la estación, a diferencia de Rainbow que se desactivaba, en Alba lo oportuno en convertirla en [[Estación Privada]]
