@@ -4,3 +4,4 @@ Además de la WEB de Meteoclimatic, dispones de diferentes métodos para consult
 * [Meteobot (envío de datos)](https://github.com/meteoclimatic/Alba/wiki/Meteobot)
 * [Envío directo sin ordenadores (envío de datos)](https://github.com/meteoclimatic/Alba/wiki/Env%C3%ADo-directo-sin-usar-ordenadores)
 * [[Compatibilidad sistemas antiguos Meteoclimatic]]
+* [[Errores más comunes en el envío de datos]]
