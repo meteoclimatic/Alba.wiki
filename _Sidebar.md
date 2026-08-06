@@ -12,6 +12,7 @@
        *  [[Protocolo Wunderground]]
        *  [[Cloud Ecowitt.net]]
    * [[Compatibilidad sistemas antiguos Meteoclimatic]]
+   * [[Errores más comunes en el envío de datos]]
 *  [[Software de Gestión de Estaciones Meteorológicas]]
    *  [[Cumulus]]
    *  [[CumulusMX]]
