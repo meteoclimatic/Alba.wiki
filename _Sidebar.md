@@ -9,7 +9,7 @@
        *  [[Protocolo Wunderground]]
        *  [[Cloud Ecowitt.net]]
    * [[Compatibilidad sistemas antiguos Meteoclimatic]]
-*  [[Software de Gestión de Estaciones Meteorológicas]] (en desarrollo)
+*  [[Software de Gestión de Estaciones Meteorológicas]]
    *  [[Cumulus]]
    *  [[CumulusMX]]
    *  [[Virtual Weather Station (VWS)]]
