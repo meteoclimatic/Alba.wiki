@@ -23,8 +23,8 @@ Son programas informáticos para distintas plataformas (Windows, Linux, OS/X). T
 <td>[[Weather Display]]<td>Sí<td>Sí<td>¿?<td>El más completo, el más complejo, solo usuarios avanzados
 </tr>
 <tr>
-<td>[[Weatherlink]]<td>Sí<td>No<td>Sí<td>Muy Obsoleto
-  *  [[WeeWX]] - Solo para Linux - Usuarios Avanzados - Completísimo
-  *  [[Wview]] - Muy Obsoleto - Linux
+<tr><td>[[Weatherlink]]<td>Sí<td>No<td>Sí<td>Muy Obsoleto</tr>
+<tr><td>[[WeeWX]]<td>Puede<td>Sí<td>Puede<td>Usuarios Avanzados - Completísimo - Fuerte curva de aprendizaje</tr>
+<tr><td>[[Wview]]<td>No<td>Sí<td>No<td>Muy Obsoleto</tr>
 
 </table>
