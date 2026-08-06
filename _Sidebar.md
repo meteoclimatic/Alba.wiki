@@ -26,6 +26,7 @@
    * Conceptos básicos de Meteoclimatic
       *  [[Zonas Horarias]] (UTC, CET, CEST, Horario Civil, etc)
       *  [[Año natural, año hidrológico, año agrícola]] ¿Cuál usa Meteoclimatic para la precipitación?
+      *  [[Estación activa, desactivada o bloqueada]]
    * Opciones de personalización de Alba
       *  [[Estaciones Favoritas]]
       *  [[Fotografías de tu estación]]
