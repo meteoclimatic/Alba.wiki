@@ -18,3 +18,4 @@
 
 * Otras preguntas sobre Alba
   *  [[Feeds RSS no funcionan]]
+  *  [[Mi estación no aparece en los mapas ni en los listados]]
