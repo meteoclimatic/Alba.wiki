@@ -22,6 +22,8 @@
       *  [[Frecuencia de actualización]]
       *  [[La Plantilla Meteoclimatic]]
       *  [[La ventana última transmisión]]
+   * Conceptos básicos de Meteoclimatic
+      *  [[Zonas Horarias]] (UTC, CET, CEST, Horario Civil, etc)
    * Opciones de personalización de Alba
       *  [[Estaciones Favoritas]]
       *  [[Fotografías de tu estación]]
