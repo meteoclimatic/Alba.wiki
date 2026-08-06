@@ -7,4 +7,4 @@ La proliferación de estaciones meteorológicas, incluso en zonas urbanas de peq
 * El texto del nombre se realizará en minúsculas, excepto las iniciales.
 * Los usuarios que deseen añadir características particulares de la estación, como pueda ser ubicación, pertenencia a asociaciones, ayuntamientos, montajes específicos, o cualquier dato de interés que consideren, pueden hacerlo en el apartado «Definición de la estación» en la configuración de su estación.
 <br><br>
-<img width="600" alt="1" src="https://github.com/user-attachments/assets/c3be116c-d348-48a0-b884-1968ea61dde3" />
+<img width="800" alt="1" src="https://github.com/user-attachments/assets/c3be116c-d348-48a0-b884-1968ea61dde3" />
