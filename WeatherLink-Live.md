@@ -6,7 +6,11 @@ Para ello necesitas solo 2 datos de la API V2 de Weatherlink.com:
 
 Para iniciar el procedimiento, ve a la configuración de la estación y pulsa en la pestaña **API**
 
+<br><br>
+<div align="center">
 <img width="800" src="https://github.com/user-attachments/assets/31696dbd-f6d7-4ca0-b9fa-3d8e59c437a8" />
+</div>
+<br><br>
 
 En el desplegable titulado "Protocolo de envío que vas a utilizar", selecciona "WeatherLink Live", automáticamente se desplegarán los campos necesarios para introducir más datos.
 
@@ -14,11 +18,17 @@ Introduce la API Key y el API Secret. Una vez hayas introducido ambos datos, haz
 
 Si has introducido los datos correctamente, te aparecerá la lista de estaciones que tienes enviando datos a Weatherlink.com, selecciona la que vayas a utilizar y haz click en "Guardar"
 
-<img width="883" height="847" alt="API WEATHERLINK 1" src="https://github.com/user-attachments/assets/5e0afed7-e1b2-44d9-b2bc-28064f09ac52" />
+<br><br>
+<div align="center"><img width="600" alt="API WEATHERLINK 1" src="https://github.com/user-attachments/assets/5e0afed7-e1b2-44d9-b2bc-28064f09ac52" /></div>
+<br><br>
 
 A continuación, si todo ha ido bien, te aparecerá la siguiente pantalla:
 
-<img width="1525" height="369" alt="API WEATHERLINK 2" src="https://github.com/user-attachments/assets/9f7ca25c-cf3d-402b-a4c6-ab9dc7278771" />
+<br><br>
+
+<div align="center"><img width="800" alt="API WEATHERLINK 2" src="https://github.com/user-attachments/assets/9f7ca25c-cf3d-402b-a4c6-ab9dc7278771" /></div>
+
+<br><br>
 
 A partir de este momento, Meteoclimatic accederá cada 15 minutos a Weatherlink.com para recoger datos de tu estación.
 
@@ -27,5 +37,5 @@ A partir de este momento, Meteoclimatic accederá cada 15 minutos a Weatherlink.
 
 ***
 
-<img width="1809" height="702" alt="API WEATHERLINK 3" src="https://github.com/user-attachments/assets/0bb27808-eb32-4d31-95d9-5a5e3868ef6d" />
-<img width="696" height="250" alt="API WEATHERLINK 4" src="https://github.com/user-attachments/assets/a9f4b911-df70-4d33-992b-25a75451fd60" />
+<div align="center"><img width="800" alt="API WEATHERLINK 3" src="https://github.com/user-attachments/assets/0bb27808-eb32-4d31-95d9-5a5e3868ef6d" /></div>
+<div align="center"><img width="600" alt="API WEATHERLINK 4" src="https://github.com/user-attachments/assets/a9f4b911-df70-4d33-992b-25a75451fd60" /></div>
