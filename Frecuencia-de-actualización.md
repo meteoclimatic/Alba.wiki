@@ -42,3 +42,5 @@ La frecuencia de actualización de las estaciones Meteoclimatic depende del sist
     <td>Visual Star Meteoclimatic es un programa cerrado, preparado para enviar datos cada 15 minutos, por lo que en Meteoclimatic no se podrá actualizar con menor frecuencia de tiempo</td>
   </tr>
 </table>
+
+### IMPORTANTE: Mientras Alba esté en pruebas, los datos enviados por Visual Star Meteoclimatic, así como los envíos a la API V2 (Rainbow) se actualizarán en Alba cada 15 minutos.
