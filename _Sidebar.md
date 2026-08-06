@@ -33,6 +33,7 @@
       *  [[Estación Privada]]
       *  [[Estación con Avisos, Estación No Fiable]]
       *  [[Inconsistencias]] Qué son y como corregirlas
+      *  [[IR]] El Índice Robertson
    * Opciones de personalización de Alba
       *  [[Estaciones Favoritas]]
       *  [[Fotografías de tu estación]]
