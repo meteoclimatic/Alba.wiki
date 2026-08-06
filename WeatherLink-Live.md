@@ -36,7 +36,23 @@ A partir de este momento, Meteoclimatic accederá cada 15 minutos a Weatherlink.
 
 
 ***
-# Como Anular el envío mediante Weatherlink.com
+# Como Anular el envío mediante Weatherlink Live
+
+Entra en la configuración de la estación y pulsa en la opción API tal como hiciste para darlo de alta.
+
+Te aparecerá esta pantalla indicando que la estación está enviando datos mediante Weatherlink Live
 
 <div align="center"><img width="800" alt="API WEATHERLINK 3" src="https://github.com/user-attachments/assets/0bb27808-eb32-4d31-95d9-5a5e3868ef6d" /></div>
+
+<br><br>
+Haz click en "Cancelar actualizaciones desde Weatherlink Live"
+
+Obtendrás la siguiente pantalla:
+
+<br><br>
+
 <div align="center"><img width="600" alt="API WEATHERLINK 4" src="https://github.com/user-attachments/assets/a9f4b911-df70-4d33-992b-25a75451fd60" /></div>
+
+<br><br>
+
+A partir de este momento, el envío mediante Weatherlink Live se habrá cancelado.
