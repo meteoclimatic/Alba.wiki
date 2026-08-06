@@ -36,6 +36,7 @@ A partir de este momento, Meteoclimatic accederá cada 15 minutos a Weatherlink.
 
 
 ***
+# Como Anular el envío mediante Weatherlink.com
 
 <div align="center"><img width="800" alt="API WEATHERLINK 3" src="https://github.com/user-attachments/assets/0bb27808-eb32-4d31-95d9-5a5e3868ef6d" /></div>
 <div align="center"><img width="600" alt="API WEATHERLINK 4" src="https://github.com/user-attachments/assets/a9f4b911-df70-4d33-992b-25a75451fd60" /></div>
