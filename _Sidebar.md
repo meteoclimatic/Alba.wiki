@@ -24,6 +24,7 @@
       *  [[La ventana última transmisión]]
    * Conceptos básicos de Meteoclimatic
       *  [[Zonas Horarias]] (UTC, CET, CEST, Horario Civil, etc)
+      *  [[Año natural, año hidrológico, año agrícola]] ¿Cuál usa Meteoclimatic para la precipitación?
    * Opciones de personalización de Alba
       *  [[Estaciones Favoritas]]
       *  [[Fotografías de tu estación]]
