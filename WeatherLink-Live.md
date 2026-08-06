@@ -19,7 +19,7 @@ Introduce la API Key y el API Secret. Una vez hayas introducido ambos datos, haz
 Si has introducido los datos correctamente, te aparecerá la lista de estaciones que tienes enviando datos a Weatherlink.com, selecciona la que vayas a utilizar y haz click en "Guardar"
 
 <br><br>
-<div><img width="600" style="border: 3px solid black;" alt="API WEATHERLINK 1" src="https://github.com/user-attachments/assets/5e0afed7-e1b2-44d9-b2bc-28064f09ac52" /></div>
+<div align="center"><img width="600" alt="API WEATHERLINK 1" src="https://github.com/user-attachments/assets/5e0afed7-e1b2-44d9-b2bc-28064f09ac52" /></div>
 <br><br>
 
 A continuación, si todo ha ido bien, te aparecerá la siguiente pantalla:
