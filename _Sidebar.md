@@ -1,6 +1,7 @@
 *  [[Como dar de alta una estación en Meteoclimatic]]
    * [[El nombre de las estaciones]] - Normas para nombrar e identificar las estaciones
-   * [[Instalación y ubicación de las estaciones Meteoclimatic]]
+   * [[Instalación de las estaciones Meteoclimatic]]
+   * [[Cambio de ubicación de las estaciones Meteoclimatic]]
 *  [[Métodos de consulta y envío de datos a Meteoclimatic]]
    * [API Meteoclimatic V3 (Consulta y envío de datos)](https://github.com/meteoclimatic/Alba/wiki/API-Meteoclimatic-V3)
    * [Meteobot (envío de datos)](https://github.com/meteoclimatic/Alba/wiki/Meteobot)
