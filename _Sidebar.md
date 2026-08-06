@@ -1,7 +1,7 @@
 *  [[Como dar de alta una estación en Meteoclimatic]]
 *  [[Métodos de consulta y envío de datos a Meteoclimatic]] (parcialmente terminado)
    * [API Meteoclimatic V3 (Consulta y envío de datos)](https://github.com/meteoclimatic/Alba/wiki/API-Meteoclimatic-V3)
-   * [Meteobot (envío de datos)](https://github.com/meteoclimatic/Alba/wiki/Meteobot)
+   * [Meteobot)](https://github.com/meteoclimatic/Alba/wiki/Meteobot)
    * [Envío directo sin ordenadores](https://github.com/meteoclimatic/Alba/wiki/Env%C3%ADo-directo-sin-usar-ordenadores)
        *  [[WeatherLink Live]]
        *  [[Protocolo Ecowitt]]
