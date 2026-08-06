@@ -9,6 +9,7 @@
   *  [[Año natural, año hidrológico, año agrícola]] ¿Cuál usa Meteoclimatic para la precipitación?
   *  [[Estación activa, desactivada o bloqueada]]
   *  [[Estación Privada]]
+  *  [[Estación con Avisos, Estación No Fiable]]
 
 * Opciones de personalización de Alba
 
