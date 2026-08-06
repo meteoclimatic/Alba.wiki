@@ -12,17 +12,17 @@ La frecuencia de actualización de las estaciones Meteoclimatic depende del sist
     <td>Meteoclimatic accede cada 5 minutos a la URL de la plantilla. La frecuencia real de actualización depende de cada cuanto tiempo sea actualizada la plantilla por el observador</td>
   </tr>
   <tr>
-    <td>API V2 y V3</td>
+    <td>API V2<sup>(*)</sup> y V3</td>
     <td>5 minutos</td>
     <td>Independientemente de la frecuencia de envío de datos desde la estación. Meteoclimatic actualizará los datos cada 5 minutos</td>
   </tr>
   <tr>
-    <td>Protocolo Ecowitt (API V2 y V3)</td>
+    <td>Protocolo Ecowitt (API V2<sup>(*)</sup> y V3)</td>
     <td>5 minutos</td>
     <td>Independientemente de la frecuencia de envío de datos desde la estación. Meteoclimatic actualizará los datos cada 5 minutos</td>
   </tr>
   <tr>
-    <td>Protocolo Wunderground (API V2 y V3</td>
+    <td>Protocolo Wunderground (API V2<sup>(*)</sup> y V3</td>
     <td>5 minutos</td>
     <td>Independientemente de la frecuencia de envío de datos desde la estación. Meteoclimatic actualizará los datos cada 5 minutos</td>
   </tr>
@@ -43,4 +43,4 @@ La frecuencia de actualización de las estaciones Meteoclimatic depende del sist
   </tr>
 </table>
 
-### IMPORTANTE: Mientras Alba esté en pruebas, los datos enviados por Visual Star Meteoclimatic, así como los envíos a la API V2 (Rainbow) se actualizarán en Alba cada 15 minutos.
+### (*)IMPORTANTE: Mientras Alba esté en pruebas, los datos enviados a la API V2 (Rainbow) se actualizarán en Alba cada 15 minutos.
