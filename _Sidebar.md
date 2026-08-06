@@ -32,6 +32,7 @@
       *  [[Estación activa, desactivada o bloqueada]]
       *  [[Estación Privada]]
       *  [[Estación con Avisos, Estación No Fiable]]
+      *  [[Inconsistencias]] Qué son y como corregirlas
    * Opciones de personalización de Alba
       *  [[Estaciones Favoritas]]
       *  [[Fotografías de tu estación]]
