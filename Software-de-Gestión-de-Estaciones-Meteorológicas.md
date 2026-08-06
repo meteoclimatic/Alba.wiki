@@ -6,10 +6,25 @@ Son programas informáticos para distintas plataformas (Windows, Linux, OS/X). T
 
 ### No busques aquí un manual de usuario de cada programa. Solo se tratan temas relativos al envío de datos a Meteoclimatic y alguna información adicional más que creemos puede ser importante
 
-  *  [[Cumulus]] Obsoleto - Funciona con Windows y Linux
-  *  [[CumulusMX]] - Funciona con Windows y Linux
-  *  [[Virtual Weather Station (VWS)]] - Muy Obsoleto - Windows
-  *  [[Weather Display]] - El más completo, el más complejo, solo usuarios avanzados - Versiones para Windows y Linux
-  *  [[Weatherlink]] - Muy Obsoleto - Windows
+<table>
+<tr>
+<th>Software<th>Windowx<th>Linux<th>OSx<th>Observaciones
+</tr>
+<tr>
+<td>[[Cumulus]]<td>Sí<td>Sí<td>¿?<td>Muy Obsoleto. Sustituido por CumulusMX
+</tr>
+<tr>
+<td>[[CumulusMX]]<td>Sí<td>Sí<td>No<td>Interface Gráfico - Manejo sencillo
+</tr>
+<tr>
+<td>[[Virtual Weather Station (VWS)]]<td>Sí<td>No<td>No<td>Muy Obsoleto
+</tr>
+<tr>
+<td>[[Weather Display]]<td>Sí<td>Sí<td>¿?<td>El más completo, el más complejo, solo usuarios avanzados
+</tr>
+<tr>
+<td>[[Weatherlink]]<td>Sí<td>No<td>Sí<td>Muy Obsoleto
   *  [[WeeWX]] - Solo para Linux - Usuarios Avanzados - Completísimo
   *  [[Wview]] - Muy Obsoleto - Linux
+
+</table>
