@@ -1,6 +1,5 @@
 La frecuencia de actualización de las estaciones Meteoclimatic depende del sistema de envío.
 
-* Estaciones que envían datos por Meteobot: Alba/
 <table>
   <tr>
     <th>Tipo de Envío</th>
@@ -18,18 +17,28 @@ La frecuencia de actualización de las estaciones Meteoclimatic depende del sist
     <td>Independientemente de la frecuencia de envío de datos desde la estación. Meteoclimatic actualizará los datos cada 5 minutos</td>
   </tr>
   <tr>
-    <td>PROTOCOLO ECOWITT (API V2 y V3)</td>
+    <td>Protocolo Ecowitt (API V2 y V3)</td>
     <td>5 minutos</td>
     <td>Independientemente de la frecuencia de envío de datos desde la estación. Meteoclimatic actualizará los datos cada 5 minutos</td>
   </tr>
   <tr>
-    <td>PROTOCOLO WUNDERGROUND (API V2 y V3</td>
+    <td>Protocolo Wunderground (API V2 y V3</td>
     <td>5 minutos</td>
     <td>Independientemente de la frecuencia de envío de datos desde la estación. Meteoclimatic actualizará los datos cada 5 minutos</td>
   </tr>
-
-
-
-
-
+  <tr>
+    <td>Cloud Ecowitt.net</td>
+    <td>5 minutos</td>
+    <td>Meteoclimatic accederá a los datos facilitados por ecowitt.net y actualizará los datos cada 5 minutos</td>
+  </tr>
+  <tr>
+    <td>API Weatherlink</td>
+    <td>15 minutos</td>
+    <td>Meteoclimatic accederá a los datos facilitados por weatherlink.com y los actualizará cada 15 minutos</td>
+  </tr>
+  <tr>
+    <td>CASO ESPECIAL: Visual Star Meteoclimatic</td>
+    <td>15 minutos</td>
+    <td>Visual Star Meteoclimatic es un programa cerrado, preparado para enviar datos cada 15 minutos, por lo que en Meteoclimatic no se podrá actualizar con menor frecuencia de tiempo</td>
+  </tr>
 </table>
