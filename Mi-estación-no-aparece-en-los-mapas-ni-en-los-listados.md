@@ -8,3 +8,6 @@ La no aparición puede suceder, por lo general, en estos casos:
 Puedes forzar la visualización en los los listados (no en los mapas) haciendo click en el botón "Mostrar todas las estaciones"
 
 <img width="478"  alt="1" src="https://github.com/user-attachments/assets/0c3ff5bb-66f7-40d9-ae87-4b47fb5a9a82" />
+ <br><br>
+
+***
