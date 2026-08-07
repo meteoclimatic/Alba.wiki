@@ -5,7 +5,7 @@ La no aparición puede suceder, por lo general, en estos casos:
 * Cuando la estación es nueva enviando datos, hasta pasados unos días
 * La estación tenga avisos por algún sensor o problemas detectados por los administradores.
 
-Puedes forzar la visualización en los los listados (no en los mapas) haciendo click en el botón "Mostrar todas las estaciones"
+Puedes forzar la visualización en los listados (no en los mapas) haciendo click en el botón "Mostrar todas las estaciones"
 
 <table>
 <tr>
