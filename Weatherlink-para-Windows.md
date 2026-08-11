@@ -11,13 +11,92 @@ Este software es gratuito, aunque para su funcionamiento es imprescindible un Da
 
 ## Información técnica
 * **Autor:** Davis Instrument
-* **Sitio web:** http://www.davisnet.com/weather/products/weather-reporting-software.asp
+* **Sitio web:** http://www.weatherlink.com
 * **Sistemas operativos:** Windows (NT, 2000, ME, XP, Vista, Win7, Win8), Mac OS X
 * **Estaciones soportadas:** Vantage Pro2, Pro, Vue, Weather Monitor II, Wizard III, Perception II
 
-== Configurar WeatherLink para Meteoclimatic ==
+## Como descargar Weatherlink (Agosto 2026)
+* Davis ha modificado en varias ocasiones el procedimiento para descargar Weatherlink
+* Actualmente (Agosto de 2026) debes haberte registrado en Weatherlink.com aunque sea con la cuenta gratuita.
+* Para descargar nos situamos en la información de la cuenta (en la derecha de la pantalla) y hacemos click en el icono que representa a una persona y posteriormente elegiremos la opción **Computer Software"
 
-'''[[Configuración WL para Meteoclimatic|Como configurarlo]]'''
+<a href="https://github.com/user-attachments/assets/21dc667b-ec75-411f-9dc1-3c92d29be563"><img width="400" alt="weatherlink" src="https://github.com/user-attachments/assets/21dc667b-ec75-411f-9dc1-3c92d29be563" /></a>
+
+## ¿Qué es Weatherlink?
+
+Se trata de un software utilizado por las estaciones de la marca Davis Instruments
+Su cometido principal está dirigido a almacenar en ficheros mensuales, los valores registrados por la estación, en nuestro ordenador.
+El camino que recorren los datos es: 
+
+`estación >> datalogger >> consola >> ordenador`
+
+Los ficheros, mensuales, generados por Weatherlink, tienen un formato binario, es decir, no están pensados para ser entendibles por humanos. El nombre que reciben estos archivos es: "aaaa-mm.wlk"; por ejemplo, Diciembre de 2015 sería: "2015-12.wlk".
+
+La consecuencia de tener un formato binario, es que no podemos editarlos con los medios tradicionales.
+
+En los archivos *.wlk reside la información de un mes, en el intervalo de tiempo que hayamos establecido al ajustar el software (un buen ajuste sería el de 5 minutos).
+
+Weatherlink tiene capacidad para realizar y automatizar FTP. Gracias a ello, podemos subir a nuestra web todo tipo de archivos generados por el programa (texto, gráficos, datos a Wunderground a PWS ..etc).
+
+### Pros de Weathelink
+* Muy fiable y robusto (es capaz de ejecutar varios procesos al mismo tiempo sin generar errores o bloqueos).
+
+### Contras de Weatherlink
+* No le gusta que otros programas externos conecten con el datalogger o "lean" los archivos wlk cuando están en uso. Para poder soslayar este inconveniente existen programas que "virtualizan los puertos COM del Pc.
+* Gráficos austeros.
+* No crea una base de datos SQL
+
+
+
+
+
+
+## Configurar WeatherLink para Meteoclimatic
+
+Mediante este tutorial podrás configurar el Weatherlink para poder enviar tus datos a Meteoclimatic. Weatherlink está disponible sólo para estaciones de Davis Instruments.
+
+Antetodo, guarda la plantilla llamada "meteoclimatic.htx" que te has descargado desde "Mis estaciones" en la carpeta "Sample Templates" del Weatherlink.
+En el menú superior del WL pulsa sobre "Setup" y selecciona "Internet Settings". 
+
+[[Archivo:001wl.jpg]]
+
+En la opción "Internet transfer enabled" pulsa el botón a su derecha para activarlo y dejarlo en "On"
+Pulsa sobre "Internet Connection Settings". Selecciona las opciones:
+- Connect through a local server
+- Use passive mode
+- Internet Transfer Enabled
+Configura los datos de tu servidor FTP para ejecutar las transferencias de datos a Internet. Para ello debes tener a mano los datos de tu proveedor.
+En "Host" debes introducir el nombre del servidor FTP de tu proveedor.
+Bajo "Username" y "Password" debes indicar el nombre de usuario y contraseña, respectivamente, para acceder a tu servidor FTP.
+Indica en "Remote path" el directorio del servidor en el que se publican los archivos visibles para la web --según el servidor puede ser "/" o "/httpdocs" u otros; consulta la documentación de tu servidor. Escribe la ruta sin las comillas.
+
+[[Archivo:002wl.jpg]]
+
+Después de pulsar sobre "OK" cerrará la ventana y regresará a la ventana principal de configuración donde podrás observar los cambios hechos anteriormente (color rojo).
+Pulsa sobre "Configure" en "Profile 1". Si tuviéramos más estaciones para un mismo WL habría que configurar "Profile 1" y "Profile 2".
+
+[[Archivo:003wl.jpg]]
+
+Una vez hecho clic sobre "Configure" se abrirá otra ventana de configuración dividida en 4 casillas. Marca la opción "Download Weather Station First" y luego pulsa sobre el botón "Select Template Files".
+
+[[Archivo:004wl.jpg]]
+
+Pulsa sobre "Add" en la nueva ventana. Busca la plantilla "meteoclimatic.htx" que has guardado al principio en la carpeta "Sample Templates". 
+
+[[Archivo:005wl.jpg]]
+
+La plantilla seleccionada anteriormente deberá aparecer en la lista según se muestra. Si es así, pulsa sobre "Ok". 
+
+[[Archivo:006wl.jpg]]
+
+Un vez finalizado el paso anterior presentará de nuevo esta ventana donde deberás configurar el tiempo de envío de datos a Internet. Selecciona un intervalo de 15 minutos; Meteoclimatic actualiza sus datos cada 15 minutos, con lo que incrementar este tiempo es inútil y sólo puede ocasionar problemas de congestión de la red.
+
+Una vez finalizado, pulsa sobre los botones "Ok" de las ventanas que quedan abiertas. La configuración de WL ha finalizado.
+
+Recuerda volver a la configuración de tu estación en Meteoclimatic y rellenar el campo "URL de la plantilla" con la dirección completa en la que reside la plantilla en tu FTP. 
+
+[[Archivo:007wl.jpg]]
+
 
 == ¿Que es WeatherLink? ==
 
