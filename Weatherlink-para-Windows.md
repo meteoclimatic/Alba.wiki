@@ -84,7 +84,7 @@ La plantilla seleccionada anteriormente deberá aparecer en la lista según se m
 
 <img width="650" height="470" alt="006wl" src="https://github.com/user-attachments/assets/179a31da-6275-4053-9108-58502f2f62bf" />
 
-Un vez finalizado el paso anterior presentará de nuevo esta ventana donde deberás configurar el tiempo de envío de datos a Internet. Selecciona un intervalo de 15 minutos; Meteoclimatic actualiza sus datos cada 15 minutos, con lo que incrementar este tiempo es inútil y sólo puede ocasionar problemas de congestión de la red.
+Un vez finalizado el paso anterior presentará de nuevo esta ventana donde deberás configurar el tiempo de envío de datos a Internet. 
 
 Una vez finalizado, pulsa sobre los botones "Ok" de las ventanas que quedan abiertas. La configuración de WL ha finalizado.
 
@@ -92,6 +92,8 @@ Recuerda volver a la configuración de tu estación en Meteoclimatic y rellenar 
 
 
 <img width="650" height="470" alt="007wl" src="https://github.com/user-attachments/assets/65d2b4a0-8dc0-4acf-97fd-cf80420de50e" />
+
+Si no dispones de espacio FTP para poder subir los archivos, Meteoclimatic pone a tu disposición [varias utilidades para Windows](https://github.com/meteoclimatic/Alba/wiki/Windows) que se encargarán de enviar nuestro archivo Meteoclimatic.htm directamente a los servidores de Meteoclimatic.
 
 
 ## ¿Podemos editar los archivos wlk de Weatherlink?
