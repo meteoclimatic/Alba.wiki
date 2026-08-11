@@ -18,7 +18,7 @@
    *  [[CumulusMX]]
    *  [[Virtual Weather Station (VWS)]]
    *  [[Weather Display]] 
-   *  [[Weatherlink]]
+   *  [[Weatherlink para Windows]]
    *  [[WeeWX]]
    *  [[Wview]]
 *  [[Preguntas y temas frecuentes]]
