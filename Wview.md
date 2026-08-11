@@ -65,8 +65,9 @@ Deberás utilizar el script preparado para Linux.
 
 [Utilidad Linux para envío de datos a Meteoclimatic](https://wiki.meteoclimatic.net/wiki/Linux-PHP_Meteoclimatic)
 
+<img width="640" align="right" alt="640px-Perfilmeteoclimatic" src="https://github.com/user-attachments/assets/60d17c43-1741-4aee-a50b-413d81b3230c" />
+
 ## Paso 3-b. Dile a Meteoclimatic donde buscar la plantilla
-Perfilmeteoclimatic.png
 
 Como último paso, una vez que se estén generando las plantillas correctamente, tendremos que ponerlas a disposición del robot de Meteoclimatic.
 
@@ -76,8 +77,9 @@ Para ello, en el perfil de nuestra estación indicaremos la URL donde vamos a de
 
 
 
-Datos en nuestro propio servidor
-Routeropenoport.jpg
+<img width="618" align="right" alt="618px-Routeropenoport" src="https://github.com/user-attachments/assets/42c6382c-f42a-4fda-9de6-b14e9d17c829" />
+##Datos en nuestro propio servidor
+
 
 Es la forma más sencilla.
 
@@ -87,12 +89,13 @@ Aquí tienes una imagen de como abrir el puerto 80, en el caso de un router para
 
 Si no tenemos dirección IP estática en nuestro domicilio, que es lo más habitual, tendremos que hacernos con los servicios de un DNS dinámico o DDNS, tal como No-Ip o dyndns. Te hacemos la advertencia que aunque algunos de estos servicios es gratuito, cada vez van quedado menos.
 
+<img width="635" align="right" alt="635px-Wviewftp1" src="https://github.com/user-attachments/assets/f9009a7a-3b2a-4a33-a091-1fddcaee5949" />
+<img width="635" align="right" alt="635px-Wviewftp2" src="https://github.com/user-attachments/assets/13e59c63-618c-4b8a-ab4d-1aed5442fff1" />
 En servidor WEB externo
-Wviewftp1.png
 
-Wviewftp2.png
 
-¿Que necesitamos?
+
+##¿Que necesitamos?
 
 Disponer de un servidor donde alojar nuestros datos.
 Enviar los datos desde nuestro Wview hasta el servidor externo.
