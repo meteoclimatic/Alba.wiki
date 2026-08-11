@@ -1,8 +1,8 @@
 
-<img width="120" alt="541px-Website" src="https://github.com/user-attachments/assets/36ed0763-39c2-42c9-951c-122881d94b64" />
-<img width="599" alt="599px-Wviewindex" src="https://github.com/user-attachments/assets/5710ed62-3cc6-4c00-84ca-b4e45b603bf4" />
-<img width="599" alt="599px-Wviewconfig1" src="https://github.com/user-attachments/assets/f50535be-740c-4fc7-b4af-2dc04c71b1bf" />
-<img width="599" alt="599px-Wviewconfig2" src="https://github.com/user-attachments/assets/cb0449e2-03e7-4e8d-9b4f-fe472bd35082" />
+<img width="240" alt="541px-Website" src="https://github.com/user-attachments/assets/36ed0763-39c2-42c9-951c-122881d94b64" />
+<img width="240" alt="599px-Wviewindex" src="https://github.com/user-attachments/assets/5710ed62-3cc6-4c00-84ca-b4e45b603bf4" />
+<img width="240" alt="599px-Wviewconfig1" src="https://github.com/user-attachments/assets/f50535be-740c-4fc7-b4af-2dc04c71b1bf" />
+<img width="240" alt="599px-Wviewconfig2" src="https://github.com/user-attachments/assets/cb0449e2-03e7-4e8d-9b4f-fe472bd35082" />
 
 
 Wview dejó de desarrollarse hace muchos años. Su web cerró hace mucho tiempo encontrándose el dominio, en Agosto de 2026, a la venta.
