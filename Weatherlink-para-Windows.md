@@ -94,7 +94,7 @@ Recuerda volver a la configuración de tu estación en Meteoclimatic y rellenar 
 <img width="650" height="470" alt="007wl" src="https://github.com/user-attachments/assets/65d2b4a0-8dc0-4acf-97fd-cf80420de50e" />
 
 
-## ¿Podemos editar los archivos wlk de Weatherlink? ==
+## ¿Podemos editar los archivos wlk de Weatherlink?
 
 Los archivos *.wlk de Weatherlink, al estar codificados en formato binario, no son editables por los medios tradicionales.
 
