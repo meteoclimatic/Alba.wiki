@@ -12,9 +12,12 @@ Cumulus es un sofware de captación y gestión de datos meteorológicos de disti
 ----
 
 ==Imágenes del programa==
-<img width="640" height="464" alt="640px-Principal" src="https://github.com/user-attachments/assets/48a858cb-5faf-4989-8b3f-8ade53764ac1" />
-<img width="996" height="722" alt="Config_Estacion" src="https://github.com/user-attachments/assets/3caa8772-1c43-4d3d-a890-755c1d2963eb" />
-<img width="1000" height="730" alt="Conf_internet1" src="https://github.com/user-attachments/assets/0551dedc-568e-4abc-aac4-7a85dbd55019" />
+<a href="https://github.com/user-attachments/assets/48a858cb-5faf-4989-8b3f-8ade53764ac1"><img width="250" alt="640px-Principal" src="https://github.com/user-attachments/assets/48a858cb-5faf-4989-8b3f-8ade53764ac1"></a>
+
+<a href="https://github.com/user-attachments/assets/3caa8772-1c43-4d3d-a890-755c1d2963eb"><img width="250" alt="Config_Estacion" src="https://github.com/user-attachments/assets/3caa8772-1c43-4d3d-a890-755c1d2963eb"></a>
+
+
+<a href="https://github.com/user-attachments/assets/0551dedc-568e-4abc-aac4-7a85dbd55019"><img width="250" alt="Conf_internet1" src="https://github.com/user-attachments/assets/0551dedc-568e-4abc-aac4-7a85dbd55019"></img></a>
 
 
 ----
@@ -24,13 +27,13 @@ Cumulus es un sofware de captación y gestión de datos meteorológicos de disti
 
 * '''Autor:''' Steve Loft (Escocia )
 
-* '''Sitio Web:''' http://sandaysoft.com/forum/index.php
+* '''Sitio Web:''' https://cumulus.hosiene.co.uk/
 
 * '''Sistemas Operativos:''' Comprobado su funcionamiento en Windows XP SP2 y 3, Vista, Windows7 y Windows 8.1 en sistemas de 32 y 64.
 
 * '''Estaciones Soportadas:''' Soporta Davis Vantage Pro y Pro2, y Vue; Oregon Scientific WM918, WMR-918, WMR-928, WMR-968, WMR88, WMR100, estaciones meteorológicas WMR200; Estaciones EasyWeather (MyDEL, Nevada, Watson, Fine Offset, WH1080, WH1081, W8681, PCE-FWS 20, etc); La Crosse WS-2300 y otros modelos de la gama WS23xx. Para más información  consulte la [[Lista Estaciones Soportadas]] en el wiki.
 
-* '''Versión actual:'''V1.9.4 de 7 de Agosto de 2.014 
+* '''Últimas versión:'''V1.9.4 de 28 de noviembre de 2.014 (discontinuado) 
 
 ----
 
