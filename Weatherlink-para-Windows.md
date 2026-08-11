@@ -46,48 +46,43 @@ Weatherlink tiene capacidad para realizar y automatizar FTP. Gracias a ello, pod
 * Gráficos austeros.
 * No crea una base de datos SQL
 
-
-
-
-
-
 ## Configurar WeatherLink para Meteoclimatic
 
-Mediante este tutorial podrás configurar el Weatherlink para poder enviar tus datos a Meteoclimatic. Weatherlink está disponible sólo para estaciones de Davis Instruments.
+Antetodo, guarda la plantilla llamada "meteoclimatic.htx" que te has tenido que  descargar previamente desde Meteoclimatic en la carpeta "Sample Templates" de Weatherlink.
 
-Antetodo, guarda la plantilla llamada "meteoclimatic.htx" que te has descargado desde "Mis estaciones" en la carpeta "Sample Templates" del Weatherlink.
 En el menú superior del WL pulsa sobre "Setup" y selecciona "Internet Settings". 
 
-[[Archivo:001wl.jpg]]
+<img width="649" height="470" alt="001wl" src="https://github.com/user-attachments/assets/f4a23b31-9d9a-4d6e-87d5-04c246f7f29a" />
 
-En la opción "Internet transfer enabled" pulsa el botón a su derecha para activarlo y dejarlo en "On"
-Pulsa sobre "Internet Connection Settings". Selecciona las opciones:
-- Connect through a local server
-- Use passive mode
-- Internet Transfer Enabled
-Configura los datos de tu servidor FTP para ejecutar las transferencias de datos a Internet. Para ello debes tener a mano los datos de tu proveedor.
-En "Host" debes introducir el nombre del servidor FTP de tu proveedor.
-Bajo "Username" y "Password" debes indicar el nombre de usuario y contraseña, respectivamente, para acceder a tu servidor FTP.
-Indica en "Remote path" el directorio del servidor en el que se publican los archivos visibles para la web --según el servidor puede ser "/" o "/httpdocs" u otros; consulta la documentación de tu servidor. Escribe la ruta sin las comillas.
+* En la opción "Internet transfer enabled" pulsa el botón a su derecha para activarlo y dejarlo en "On"* 
+* Pulsa sobre "Internet Connection Settings". Selecciona las opciones:
+  * Connect through a local server
+  * Use passive mode
+  * Internet Transfer Enabled
+* Configura los datos de tu servidor FTP para ejecutar las transferencias de datos a Internet. Para ello debes tener a mano los datos de tu proveedor.
+* En "Host" debes introducir el nombre del servidor FTP de tu proveedor.
+* Bajo "Username" y "Password" debes indicar el nombre de usuario y contraseña, respectivamente, para acceder a tu servidor FTP.
+* Indica en "Remote path" el directorio del servidor en el que se publican los archivos visibles para la web --según el servidor puede ser "/" o "/httpdocs" u otros; consulta la documentación de tu servidor. Escribe la ruta sin las comillas.
 
-[[Archivo:002wl.jpg]]
+<img width="650" height="487" alt="002wl" src="https://github.com/user-attachments/assets/3ef7457f-4e7b-4248-b945-da6b95fbbdf1" />
 
 Después de pulsar sobre "OK" cerrará la ventana y regresará a la ventana principal de configuración donde podrás observar los cambios hechos anteriormente (color rojo).
+
 Pulsa sobre "Configure" en "Profile 1". Si tuviéramos más estaciones para un mismo WL habría que configurar "Profile 1" y "Profile 2".
 
-[[Archivo:003wl.jpg]]
+<img width="650" height="487" alt="003wl" src="https://github.com/user-attachments/assets/936c363f-03f2-4fc1-9540-f2839f65d30c" />
 
 Una vez hecho clic sobre "Configure" se abrirá otra ventana de configuración dividida en 4 casillas. Marca la opción "Download Weather Station First" y luego pulsa sobre el botón "Select Template Files".
 
-[[Archivo:004wl.jpg]]
+<img width="650" height="487" alt="004wl" src="https://github.com/user-attachments/assets/2775be72-6ceb-4a0e-946d-c39ea197c6ff" />
 
 Pulsa sobre "Add" en la nueva ventana. Busca la plantilla "meteoclimatic.htx" que has guardado al principio en la carpeta "Sample Templates". 
 
-[[Archivo:005wl.jpg]]
+<img width="646" height="468" alt="005wl" src="https://github.com/user-attachments/assets/f61f9a4f-928a-4a16-abf5-8fb603e1bdb4" />
 
 La plantilla seleccionada anteriormente deberá aparecer en la lista según se muestra. Si es así, pulsa sobre "Ok". 
 
-[[Archivo:006wl.jpg]]
+<img width="650" height="470" alt="006wl" src="https://github.com/user-attachments/assets/179a31da-6275-4053-9108-58502f2f62bf" />
 
 Un vez finalizado el paso anterior presentará de nuevo esta ventana donde deberás configurar el tiempo de envío de datos a Internet. Selecciona un intervalo de 15 minutos; Meteoclimatic actualiza sus datos cada 15 minutos, con lo que incrementar este tiempo es inútil y sólo puede ocasionar problemas de congestión de la red.
 
@@ -95,7 +90,8 @@ Una vez finalizado, pulsa sobre los botones "Ok" de las ventanas que quedan abie
 
 Recuerda volver a la configuración de tu estación en Meteoclimatic y rellenar el campo "URL de la plantilla" con la dirección completa en la que reside la plantilla en tu FTP. 
 
-[[Archivo:007wl.jpg]]
+
+<img width="650" height="470" alt="007wl" src="https://github.com/user-attachments/assets/65d2b4a0-8dc0-4acf-97fd-cf80420de50e" />
 
 
 == ¿Que es WeatherLink? ==
