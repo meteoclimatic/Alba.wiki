@@ -177,25 +177,9 @@ La dirección completa **midominio.es/miestación/meteoclimatic.htm** será la q
 <a href=""https://github.com/user-attachments/assets/1c065d1f-b55f-4c3e-be2e-ab7cb24330ad""><img width="400" height="730" alt="Cumulusvisual" src="https://github.com/user-attachments/assets/1c065d1f-b55f-4c3e-be2e-ab7cb24330ad" /></a>
 
 
-Si no disponemos de espacio FTP para poder subir nuestros archivos, Meteoclimatic pone a nuestra disposición el programa [[Visual Star Meteoclimatic]], el cual se encargará de enviar nuestro archivo Meteoclimatic.htm directamente a los servidores de Meteocliamtic.
+Si no disponemos de espacio FTP para poder subir nuestros archivos, Meteoclimatic pone a nuestra disposición [varias utilidades para Windows (https://github.com/meteoclimatic/Alba/wiki/Windows)] que se encargarán de enviar nuestro archivo Meteoclimatic.htm directamente a los servidores de Meteocliamtic.
 
 Para ello la configuración de Cumulus cambia ligeramente con respecto al envío por FTP, como podemos ver en la imagen, queda todo igual menos la columna "Remote Filenames", dadoq ue en vez de poner una dirección de un servidor, vamos a poner una dirección de nuestro propio equipo, en este caso yo he escogido poner el archivo generado en "C" por lo que la dirección queda de la siguiente manera "C:\Meteoclimatic.htm". 
 
 Se sigue marcando la casilla "Process", pero no marcamos la de FTP, ya que si lo hacemos, nos estaría generando mensajes de error continuamente.
 
-== [[FAQ CU| '''Preguntas frecuentes y FAQ de Cumulus''']]==
-===He usado WeatherLink muchos años. ¿Puedo traspasar los datos a Cumulus?===
-Si. Sigue las instrucciones de este enlace en el foro de Cumulus
-
-'''[http://sandaysoft.com/forum/viewtopic.php?f=6&t=11349 http://sandaysoft.com/forum/viewtopic.php?f=6&t=11349]'''
-
-Está en inglés. Si algún amable usuario tiene paciencia, lo puede traducir e incorporar a la wiki de Meteoclimatic.
-
-<br>
-<br>
------------------------------
-
-<br>
-'''[[Programas de adquisición de datos|Volver a Programas de adquisición de datos]]'''
-
-'''[[Página principal|Volver al Indice General]]'''
