@@ -174,10 +174,10 @@ La dirección completa **midominio.es/miestación/meteoclimatic.htm** será la q
 
 ## Configuración para subir con Visual Star Meteoclimatic
 
-<a href="https://github.com/user-attachments/assets/1c065d1f-b55f-4c3e-be2e-ab7cb24330ad""><img width="400" height="730" alt="Cumulusvisual" src="https://github.com/user-attachments/assets/1c065d1f-b55f-4c3e-be2e-ab7cb24330ad" /></a>
+<a href="https://github.com/user-attachments/assets/1c065d1f-b55f-4c3e-be2e-ab7cb24330ad"><img width="400" alt="Cumulusvisual" src="https://github.com/user-attachments/assets/1c065d1f-b55f-4c3e-be2e-ab7cb24330ad" /></a>
 
 
-Si no disponemos de espacio FTP para poder subir nuestros archivos, Meteoclimatic pone a nuestra disposición [varias utilidades para Windows] (https://github.com/meteoclimatic/Alba/wiki/Windows) que se encargarán de enviar nuestro archivo Meteoclimatic.htm directamente a los servidores de Meteocliamtic.
+Si no disponemos de espacio FTP para poder subir nuestros archivos, Meteoclimatic pone a nuestra disposición [varias utilidades para Windows](https://github.com/meteoclimatic/Alba/wiki/Windows) que se encargarán de enviar nuestro archivo Meteoclimatic.htm directamente a los servidores de Meteocliamtic.
 
 Para ello la configuración de Cumulus cambia ligeramente con respecto al envío por FTP, como podemos ver en la imagen, queda todo igual menos la columna "Remote Filenames", dadoq ue en vez de poner una dirección de un servidor, vamos a poner una dirección de nuestro propio equipo, en este caso yo he escogido poner el archivo generado en "C" por lo que la dirección queda de la siguiente manera "C:\Meteoclimatic.htm". 
 
