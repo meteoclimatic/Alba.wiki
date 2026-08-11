@@ -94,21 +94,26 @@ Recuerda volver a la configuración de tu estación en Meteoclimatic y rellenar 
 <img width="650" height="470" alt="007wl" src="https://github.com/user-attachments/assets/65d2b4a0-8dc0-4acf-97fd-cf80420de50e" />
 
 
-== ¿Que es WeatherLink? ==
+## ¿Podemos editar los archivos wlk de Weatherlink? ==
 
-'''[[¿Que es Weatherlink?|¿Que es Weatherlink?]]'''
+Los archivos *.wlk de Weatherlink, al estar codificados en formato binario, no son editables por los medios tradicionales.
 
-== ¿Podemos editar los archivos wlk de Weatherlink? ==
+Para poder editarlos, debemos acudir a herramientas de terceros que nos permitan hacerlo. **La mas conocida es 'EditWlk2** que se puede descargar desde la web de su autor: http://www.meteo-gujan.org/Visiteurs/ (archivo EditWlk2.01.ex_ )
 
-'''[[¿Podemos editar los archivos wlk de Weatherlink?|Como editar los archivos wlk]]'''
+Conviene leer: http://www.meteo-gujan.org/Visiteurs/Doc__EditWlk.html
 
-== Configurar Weatherlink para enviar datos de nuestra estación a Wunderground ==
+El archivo descargado hay que renombrarlo como EditWlk2.01.exe
 
-'''[[Configurar weatherlink para wunderground|Configurar Weatherlink para Wunderground]]'''
+Hay que recordar que es muy aconsejable:
+* Antes de nada, realizar una copia de respaldo del archivo afectado
+* Trabajar sobre otra copia del archivo afectado en un directorio diferente al de nuestra estación
+* Hay que tener cuidado de respetar el formato de cada celda (número o texto); por ejemplo, para una temperatura nó sería válido el valor 14,7ºC y se pueden producir resultados garrafales.
+* Se puede insertar una línea en blanco pulsando el botón Insérer ligne
+* Pueden exportarse (e importarse) los valores en formato csv
+* Para guardar los cambios hay que pesionar en el botón Enregistrer le fichier (wlk)
 
-== Como aprovechar nuestros datos enviados de Weatherlink a Wunderground ==
+Una vez que lo hayamos corregido y antes de insertarlo en el subdirectorio de nuestra estación, hay que cerrar el programa Weatherlink.
 
-'''[[Como aprovechar nuestros datos wunderground|Aprovechar nuestros datos Weatherlink-Wunderground]]'''
 
 
 
