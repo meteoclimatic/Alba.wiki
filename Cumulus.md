@@ -1,26 +1,18 @@
 <div>
 <h2 style="color:#FF0000;">
-<center>'''<big>La última versión de Cumulus es la 1.9.4 Build 1099 y se lanzó en Noviembre de 2014</big>'''</center><br>
-<center>'''<big>En la actualidad (Agosto 2026) es totalmente operativa para las estaciones soportadas</big>'''</center>
+<center>La última versión de Cumulus es la 1.9.4 Build 1099 y se lanzó en Noviembre de 2014</center><br>
+<center>En la actualidad (Agosto 2026) es totalmente operativa para las estaciones soportadas</center>
 </h2>
 </div>
 <br><br>
-==CUMULUS==
 
 Cumulus es un sofware de captación y gestión de datos meteorológicos de distintas marcas y modelos de estaciones meteorológicas automáticas (EMA). Es muy sencillo e intuitivo, capaz de generar gráficos e informes configurables y subir datos a distintas Redes Meteorológicas y a web,s privadas vía FTP
 
-----
+***
 
-==Imágenes del programa==
-<a href="https://github.com/user-attachments/assets/48a858cb-5faf-4989-8b3f-8ade53764ac1"><img width="250" alt="640px-Principal" src="https://github.com/user-attachments/assets/48a858cb-5faf-4989-8b3f-8ade53764ac1"></a>
+<a href="https://github.com/user-attachments/assets/48a858cb-5faf-4989-8b3f-8ade53764ac1"><img width="250" alt="640px-Principal" src="https://github.com/user-attachments/assets/48a858cb-5faf-4989-8b3f-8ade53764ac1"></a><a href="https://github.com/user-attachments/assets/3caa8772-1c43-4d3d-a890-755c1d2963eb"><img width="250" alt="Config_Estacion" src="https://github.com/user-attachments/assets/3caa8772-1c43-4d3d-a890-755c1d2963eb"></a><a href="https://github.com/user-attachments/assets/0551dedc-568e-4abc-aac4-7a85dbd55019"><img width="250" alt="Conf_internet1" src="https://github.com/user-attachments/assets/0551dedc-568e-4abc-aac4-7a85dbd55019"></img></a>
 
-<a href="https://github.com/user-attachments/assets/3caa8772-1c43-4d3d-a890-755c1d2963eb"><img width="250" alt="Config_Estacion" src="https://github.com/user-attachments/assets/3caa8772-1c43-4d3d-a890-755c1d2963eb"></a>
-
-
-<a href="https://github.com/user-attachments/assets/0551dedc-568e-4abc-aac4-7a85dbd55019"><img width="250" alt="Conf_internet1" src="https://github.com/user-attachments/assets/0551dedc-568e-4abc-aac4-7a85dbd55019"></img></a>
-
-
-----
+***
 
 
 ==Información Técnica==
