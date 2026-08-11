@@ -63,7 +63,7 @@ Con ello, Wview generará la plantilla de Meteoclimatic y la situará en /var/li
 ## Paso 3-a. Configura y utiliza el script para envío automático a Meteoclimatic
 Deberás utilizar el script preparado para Linux.
 
-[Utilidad Linux para envío de datos a Meteoclimatic](https://wiki.meteoclimatic.net/wiki/Linux-PHP_Meteoclimatic)
+[Utilidades Linux para envío de datos a Meteoclimatic](https://github.com/meteoclimatic/Alba/wiki/Linux---OSX)
 
 <img width="640" align="right" alt="640px-Perfilmeteoclimatic" src="https://github.com/user-attachments/assets/60d17c43-1741-4aee-a50b-413d81b3230c" />
 
