@@ -16,15 +16,15 @@ Cumulus es un sofware de captación y gestión de datos meteorológicos de disti
 
 
 ## Información Técnica
-* Autor: Steve Loft (Escocia )
-* Sitio Web: https://cumulus.hosiene.co.uk/
-* Sistemas Operativos: Comprobado su funcionamiento en Windows XP SP2 y 3, Vista, Windows7 y Windows 8.1 en sistemas de 32 y 64.
-* Estaciones Soportadas:
+* **Autor:** Steve Loft (Escocia )
+* **Sitio Web:** https://cumulus.hosiene.co.uk/
+* **Sistemas Operativos:** Comprobado su funcionamiento en Windows XP SP2 y 3, Vista, Windows7 y Windows 8.1 en sistemas de 32 y 64.
+* **Estaciones Soportadas:**
   * Davis Vantage Pro y Pro2, y Vue
   * Oregon Scientific WM918, WMR-918, WMR-928, WMR-968, WMR88, WMR100, WMR200
   * Estaciones EasyWeather (MyDEL, Nevada, Watson, Fine Offset, WH1080, WH1081, W8681, PCE-FWS 20, etc)
   * La Crosse WS-2300 y otros modelos de la gama WS23xx.
-* '''Última versión:'''V1.9.4 de 28 de noviembre de 2.014 (discontinuado) 
+* **Última versión:** V1.9.4 de 28 de noviembre de 2.014 (discontinuado) 
 
 ***
 
@@ -61,11 +61,11 @@ El resto de opciones varía un poco entre los gustos personales y el tipo de est
 No se debe marcar la opción "use bearing zero when calm" dado que al no detectar movimiento de la veleta siempre marcaría dirección Norte
 
 ### Program Settings
-* Confirm Shutdown'''- la marcaremos para evitar un cierre accidental de forma que nos pregunta si realmente queremos cerrar el programa.
-* Close on Suspend'''- Si marcamos esta opción el programa se cierra al entrar Windows en modo suspensión ( MUY IMPORTANTE, no se debe permitir que Windows entre en modo suspensión cuando se está ejecutando Cumulus ).
-* Stop 2nd instance'''-Al marcar esta casilla evitaremos que Cumulus se ejecute por duplicado.
-* Restart if unplugged'''- Se reiniciará Cumulus si este detecta que se ha perdido la conexión con la consola.
-* Restart if data stops'''- Se reiniciará Cumulus si detecta que no le llegan datos aunque no haya pérdida de comunicación con la consola.
+* **Confirm Shutdown** La marcaremos para evitar un cierre accidental de forma que nos pregunta si realmente queremos cerrar el programa.
+* **Close on Suspend** Si marcamos esta opción el programa se cierra al entrar Windows en modo suspensión ( MUY IMPORTANTE, no se debe permitir que Windows entre en modo suspensión cuando se está ejecutando Cumulus ).
+* **Stop 2nd instance** Al marcar esta casilla evitaremos que Cumulus se ejecute por duplicado.
+* **Restart if unplugged** Se reiniciará Cumulus si este detecta que se ha perdido la conexión con la consola.
+* **Restart if data stops** Se reiniciará Cumulus si detecta que no le llegan datos aunque no haya pérdida de comunicación con la consola.
 
 ### Location
 
@@ -159,7 +159,7 @@ El resto de las secciones de esta pantalla son para configurar la subida de dato
 En esta segunda pestaña de configuración para los envíos de internet, podremos definir hasta 10 archivos distintos, Cumulus puede gestionar hasta 100, pero el resto hay que hacerlo de otra manera más compleja que no viene al caso pues para meteoclimatic nos sobran con estos.
 
 
-En la columna "Local filenames" tenemos que poner la dirección donde tenemos guardada [[La Plantilla]] que  hemos descargado de Meteoclimatic. Como normalmente la tendremos en "C", la dirección que debiéramos poner ahí sería "C:\MeteoclimaticT.htm". Si la hemos guardado en cualquier otro sitio, pondremos la dirección correcta.
+En la columna "Local filenames" tenemos que poner la dirección donde tenemos guardada la [[La-Plantilla-Meteoclimatic]] que  hemos descargado de Meteoclimatic. Como normalmente la tendremos en "C", la dirección que debiéramos poner ahí sería "C:\MeteoclimaticT.htm". Si la hemos guardado en cualquier otro sitio, pondremos la dirección correcta.
 
 
 En la columna "Remote filenames" pondremos la dirección  de nuestro servidor, pero como en la pantalla anterior hemos puesto ya el nombre de dominio y el directorio, aquí tendremos que poner sólo el resto de la dirección.
