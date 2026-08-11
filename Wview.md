@@ -65,7 +65,7 @@ Deberás utilizar el script preparado para Linux.
 
 [Utilidades Linux para envío de datos a Meteoclimatic](https://github.com/meteoclimatic/Alba/wiki/Linux---OSX)
 
-<img width="640" align="right" alt="640px-Perfilmeteoclimatic" src="https://github.com/user-attachments/assets/60d17c43-1741-4aee-a50b-413d81b3230c" />
+<img width="640" alt="URL Alba" src="https://github.com/user-attachments/assets/f6b12368-a82d-4a08-8827-cf2d8af358cc" />
 
 ## Paso 3-b. Dile a Meteoclimatic donde buscar la plantilla
 
@@ -74,8 +74,6 @@ Como último paso, una vez que se estén generando las plantillas correctamente,
 En este momento, no es posible que Wview envíe los datos directamente a Meteoclimat, pero si que Meteoclimatic los busque en el servidor WEB que le indiquemos.
 
 Para ello, en el perfil de nuestra estación indicaremos la URL donde vamos a dejar disponible dicha plantilla.
-
-
 
 <img width="618" align="right" alt="618px-Routeropenoport" src="https://github.com/user-attachments/assets/42c6382c-f42a-4fda-9de6-b14e9d17c829" />
 
