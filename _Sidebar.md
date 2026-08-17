@@ -26,6 +26,7 @@
       *  [[Frecuencia de actualización]]
       *  [[La Plantilla Meteoclimatic]]
       *  [[La ventana última transmisión]]
+      *  [[Desfase de actualización entre la lista de estaciones y la consola]]
    * Conceptos básicos de Meteoclimatic
       *  [[Zonas Horarias]] (UTC, CET, CEST, Horario Civil, etc)
       *  [[Año natural, año hidrológico, año agrícola]] ¿Cuál usa Meteoclimatic para la precipitación?
