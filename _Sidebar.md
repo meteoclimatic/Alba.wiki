@@ -42,3 +42,5 @@
       *  [[Feeds RSS no funcionan]]
       *  [[Mi estación no aparece en los mapas ni en los listados]]
       *  [[Como avisar a otra estación de errores observados en la misma]]
+      *  [[La consola de la estación]]
+         *  [[Humidex]]
