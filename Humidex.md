@@ -1,7 +1,7 @@
 
 <a href="https://github.com/user-attachments/assets/d950ae6b-3e41-4384-aa94-0c4a5d084f28"><img width="512" align="right" alt="image" src="https://github.com/user-attachments/assets/d950ae6b-3e41-4384-aa94-0c4a5d084f28" />
 
-El humidex (abreviatura del índice de humedad) es un número de índice utilizado por los meteorólogos canadienses para describir qué tan caluroso es el clima para la persona promedio, combinando el efecto del calor y la humedad. El término humidex es una innovación canadiense acuñada en 1965.[[1]](https://es.wikipedia.org/wiki/Humidex#cite_note-1) El humidex es una [cantidad adimensional](https://es.wikipedia.org/wiki/Magnitud_adimensional) basada en el [punto de rocío](https://es.wikipedia.org/wiki/Punto_de_roc%C3%ADo).
+El humidex (abreviatura del índice de humedad) es un número de índice utilizado por los meteorólogos canadienses para describir qué tan caluroso es el clima para la persona promedio, combinando el efecto del calor y la humedad. El término humidex es una innovación canadiense acuñada en 1965. El humidex es una [cantidad adimensional](https://es.wikipedia.org/wiki/Magnitud_adimensional) basada en el [punto de rocío](https://es.wikipedia.org/wiki/Punto_de_roc%C3%ADo).
 
 Gama de humidex: Escala de confort:
 
