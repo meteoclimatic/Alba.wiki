@@ -16,3 +16,5 @@ Referencia: https://es.wikipedia.org/wiki/Humidex
 El dato de Humidex aparece en las estaciones de Meteoclimatic cuando se da una de estas condiciones:
 * La temperatura actual es superior a 20 grados y el índice Humidex supera en 5 grados la actual.
 * La temperatura es superior a 30 y el humidex lo supera en 2
+
+<img width="704" height="572" alt="image" src="https://github.com/user-attachments/assets/39ae40cb-37c0-49f6-b26d-37bdd39253b3" />
