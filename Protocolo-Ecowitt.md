@@ -7,4 +7,4 @@ Aparentemente este protocolo es una variación del protocolo Wunderground, pero 
 
 **Si tienes una estación Ecowitt o compatible (muchos modelos de Froggit, Waldbeck, Sainlogic, Misol, etc) puedes ver las instrucciones para configurar el envío de datos a Meteoclimatic en este enlace: https://github.com/meteoclimatic/Alba/wiki/Protocolo-Ecowitt-en-consolas-Ecowitt**
 
-Importante: No todas las estaciones Froggit, Sainlogic, etc, son clónicas de Ecowitt. Tenlo en cuenta
+## Importante: No todas las estaciones Froggit, Sainlogic, etc, son clónicas de Ecowitt. Tenlo en cuenta
