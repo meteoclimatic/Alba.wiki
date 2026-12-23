@@ -42,6 +42,7 @@
    * Otras preguntas sobre Alba
       *  [[Feeds RSS no funcionan]]
       *  [[Mi estación no aparece en los mapas ni en los listados]]
+      *  [[Como ver datos de Meteoclimatic de días anteriores]]
       *  [[Como avisar a otra estación de errores observados en la misma]]
       *  [[La consola de la estación]]
          *  [[Humidex]]
