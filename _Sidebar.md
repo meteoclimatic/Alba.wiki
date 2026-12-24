@@ -46,3 +46,6 @@
       *  [[Como avisar a otra estación de errores observados en la misma]]
       *  [[La consola de la estación]]
          *  [[Humidex]]
+      *  [[Configuración de la estación y modificación de datos]]
+         *  [[Como modificar los datos históricos de la estación]]
+         *  [[Gestión de los envíos de datos por API]]
