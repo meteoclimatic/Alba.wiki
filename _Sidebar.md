@@ -2,6 +2,7 @@
    * [[El nombre de las estaciones]] - Normas para nombrar e identificar las estaciones
    * [[Instalación de las estaciones Meteoclimatic]]
    * [[Cambio de ubicación de las estaciones Meteoclimatic]]
+*  [[Configuración de la estación y modificación de datos]]
 *  [[Métodos de consulta y envío de datos a Meteoclimatic]]
    * [API Meteoclimatic V3 (Consulta y envío de datos)](https://github.com/meteoclimatic/Alba/wiki/API-Meteoclimatic-V3)
    * [Meteobot (envío de datos)](https://github.com/meteoclimatic/Alba/wiki/Meteobot)
@@ -46,6 +47,4 @@
       *  [[Como avisar a otra estación de errores observados en la misma]]
       *  [[La consola de la estación]]
          *  [[Humidex]]
-      *  [[Configuración de la estación y modificación de datos]]
-         *  [[Como modificar los datos históricos de la estación]]
-         *  [[Gestión de los envíos de datos por API]]
+      *  [[Como modificar los datos históricos de la estación]]
