@@ -23,6 +23,9 @@ Y cuando hayas terminado, antes de pinchar en ENVIAR, comprueba que hayas marcad
 
 Una vez creada la estación, te aparecerán automáticamente más opciones:
 
+<img width=800 src="https://github.com/user-attachments/assets/94df0d59-b645-4d95-bbba-62da56750d0b" />
+
+
 ## Información del entorno
 
 En esta página debes indicar información de como y donde está instalada la estación:
