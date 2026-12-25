@@ -14,6 +14,7 @@
        *  [[Cloud Ecowitt.net]]
    * [[Compatibilidad sistemas antiguos Meteoclimatic]]
    * [[Errores más comunes en el envío de datos]]
+*  [[Gestión de datos históricos de las estaciones]]
 *  [[Software de Gestión de Estaciones Meteorológicas]]
    *  [[Cumulus]]
    *  [[CumulusMX]]
@@ -47,4 +48,3 @@
       *  [[Como avisar a otra estación de errores observados en la misma]]
       *  [[La consola de la estación]]
          *  [[Humidex]]
-      *  [[Como modificar los datos históricos de la estación]]
