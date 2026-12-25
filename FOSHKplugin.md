@@ -5,7 +5,7 @@ La configuración del reenvío sería:
 <code>[Forward]
 FWD_ENABLE = True
 FWD_CMT = Forward for Meteoclimatic API V3 in EW protocol
-FWD_URL = http://api.meteoclimatic.com/v3/station/wxupdate/codigoestacion/apikey
+FWD_URL = http://api.m11c.net/v3/station/wxupdate/codigoestacion/apikey
 FWD_TYPE = EWRAW
 FWD_STATUS = False</code>
 
