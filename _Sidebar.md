@@ -23,6 +23,7 @@
    *  [[Weatherlink para Windows]]
    *  [[WeeWX]]
    *  [[Wview]]
+   *  [[FOSHKplugin]]
 *  [[Preguntas y temas frecuentes]]
    * Actualización de las estaciones
       *  [[Frecuencia de actualización]]
